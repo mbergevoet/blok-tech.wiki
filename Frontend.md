@@ -51,6 +51,13 @@ Er bestaan ook al standaard high order function in de ES6 library van JavaScript
 
 # Dag 3 Js bootcamp
 
+## Objects en Arrays
+
+Een object is een verzameling van variabelen. Een array is ook een object maar werkt anders dan een standaard object. 
+Met de "dot notation" kun je de variabelen binnen een object aanroepen (bijv. kast.lade). In een array kan dat ook maar dan gebruik je de index waarde (bijv. kast[0]).
+Je kunt in een object ook objecten aanmaken en daar weer variabelen in stoppen. Zelf functions binnen een object zijn mogelijk, maar dan noem je ze methodes. 
+Een array kan ook bestaan uit objecten of functies.
+
 # Dag 4 Js bootcamp
 
 # Dag 5 Js bootcamp
