@@ -55,10 +55,20 @@ Er bestaan ook al standaard high order function in de ES6 library van JavaScript
 
 Een object is een verzameling van variabelen. Een array is ook een object maar werkt anders dan een standaard object. 
 Met de "dot notation" kun je de variabelen binnen een object aanroepen (bijv. kast.lade). In een array kan dat ook maar dan gebruik je de index waarde (bijv. kast[0]).
-Je kunt in een object ook objecten aanmaken en daar weer variabelen in stoppen. Zelf functions binnen een object zijn mogelijk, maar dan noem je ze methodes. 
+Je kunt in een object ook objecten aanmaken en daar weer variabelen in stoppen of je kunt array's in een object stoppen. Zelf functions binnen een object zijn mogelijk, maar dan noem je ze methodes. 
 Een array kan ook bestaan uit objecten of functies.
 
 # Dag 4 Js bootcamp
+
+## Scope
+Met scope wordt de toegankelijkheid en zichtbaarheid van variabelen bedoelt. 
+
+Global scope, dit betekent dat variabele/function/object/array overal in de code kunnen worden opgeroepen.
+Local/Function scope, dit bekent dat variabele/function/object/array alleen kunnen worden gebruikt binnen een function.
+Block scope, dit gaat alleen over let en const, deze kunnen namelijk niet gebruikt worden buiten een block oftewel curley braces.
+
+## Hoisting
+Wanneer een variabele/function/object/array wordt aangeroepen voordat hij gedefinieerd is zorg de JavaScript interpreter er voor dat de definitie naar boven wordt geplaatst (gehoist) zodat de code kan werken.
 
 # Dag 5 Js bootcamp
 
