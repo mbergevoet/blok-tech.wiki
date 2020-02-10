@@ -1,4 +1,4 @@
-#Brainstormen over dating app functies
+# Brainstormen over dating app functies
 * Mensen ontmoeten op basis van hobbies, sport, muziek, huisdieren etc.
 * Baasjes van dieren elkaar laten ontmoeten
 * "Dating" om nieuwe vrienden te maken, dus zonder liefde
