@@ -72,5 +72,13 @@ Wanneer een variabele/function/object/array wordt aangeroepen voordat hij gedefi
 
 # Dag 5 Js bootcamp
 
+## Sync vs. Async
+
+## Callbacks
+
+## Promises
+
+## Async Await
+
 
 
