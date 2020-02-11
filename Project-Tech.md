@@ -18,5 +18,10 @@
 # Research
 
 ## Benchmark
+### Kenmerken van bestaande dating apps
+E-matching: Alleen voor serieuze relaties. Je geeft zelf aan naar wat je opzoek bent en maakt zelf de matches. De organisatie van E-matching kan jou ook tips en adviezen geven of je kunt een "DatingPro" inschakelen.
+Tinder: Voor serieuze relaties maar vooral voor korte ontmoetingen. Je swiped door een kaarten stapel naar links of rechts om iemand te liken of af te wijzen. Je kunt de leeftijd en afstand kiezen waarop je mensen wilt zien in de kaarten stapel.
+Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
+
 
 ## Style Guide
