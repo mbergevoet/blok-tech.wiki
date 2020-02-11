@@ -136,7 +136,27 @@ Het algorithme doet een voorstel en op basis van de foto en de interesses en die
 </section>
 ```
 #### Javascript
-Profiel informatie word in een array opgeslagen die vervolgens in de database komt. Die array's worden gefilterd met een js functie die de matches ophaalt en toont aan de gebruiker die vervolgens kan goedkeuren. 
+Profiel informatie word in een object of array opgeslagen die vervolgens in de database komt. Die array's worden gefilterd met een js functie die de matches ophaalt en toont aan de gebruiker die vervolgens kan goedkeuren. 
+
+### Workload
+
+#### Stappen
+Dating site/profielen maken in html
+Dating site/profielen maken in css
+Knoppen in js klikbaar maken
+Informatie in array's stoppen
+Array's in de database opslaan
+On click een request die de interesses opvraagt van de andere profielen sturen naar de database sturen
+Het request vergelijken met jou profiel interesses
+De overeenkomende profielen laten zien aan jou
+
+#### Uren
+
+HTML en indeling (8h)
+CSS responsive & styling (10h)
+Client side JS (20h)
+Server/ Node JS (20h)
+Database opzetten (10h)
 
 ## Back-end
 
