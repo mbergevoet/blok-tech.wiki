@@ -111,7 +111,7 @@ Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
 ## Front-end
 
 ### Jobstory
-Als Ik een profiel heb met mijn hobbie's en specificaties wil ik mensen met de zelfde interesses zien zodat ik iemand kan ontmoeten met de zelfde interesses en ik beter pas bij die gene.
+Als Ik een profiel heb met mijn hobby's en interesses wil ik mensen met de zelfde interesses kunnen opzoeken en matchen of afwijzen zodat ik iemand kan ontmoeten met de zelfde interesses en ik beter pas bij die gene.
 
 ### HTML CSS JavaScript Breakdown
 Ik heb profielen nodig op de site met informatie er in over de desbetreffende persoon.
@@ -120,7 +120,7 @@ Het algorithme doet een voorstel en op basis van de foto en de interesses en die
 ```html
 <section class ="profiel container">
    <figure>
-      <img><a url ="profile.png"></a></img>
+      <img url ="profile.png>
       <figcaption>Jan van dijk</figcaption>
    </figure>
    <p>
@@ -136,9 +136,10 @@ Het algorithme doet een voorstel en op basis van de foto en de interesses en die
 ```
 Profiel informatie word in een array opgeslagen en die met filter functies ophalen en die matchen met andere informatie in andere profielen. 
 
-
-
 ## Back-end
+
+### Node JS
+Modules kun je gebruiken voor promises. Je deelt je code op in losse bestanden en die kun je hergebruiken met behulp van een promise.
 
 ## Project Tech
 ### Benchmark
