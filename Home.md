@@ -141,22 +141,22 @@ Profiel informatie word in een object of array opgeslagen die vervolgens in de d
 ### Workload
 
 #### Stappen
-Dating site/profielen maken in html
-Dating site/profielen maken in css
-Knoppen in js klikbaar maken
-Informatie in array's stoppen
-Array's in de database opslaan
-On click een request die de interesses opvraagt van de andere profielen sturen naar de database sturen
-Het request vergelijken met jou profiel interesses
-De overeenkomende profielen laten zien aan jou
+1. Dating site/profielen maken in html
+1. Dating site/profielen maken in css
+1. Knoppen in js klikbaar maken
+1. Informatie in array's stoppen
+1. Array's in de database opslaan
+1. On click een request die de interesses opvraagt van de andere profielen sturen naar de database sturen
+1. Het request vergelijken met jou profiel interesses
+1. De overeenkomende profielen laten zien aan jou
 
 #### Uren
 
-HTML en indeling (8h)
-CSS responsive & styling (10h)
-Client side JS (20h)
-Server/ Node JS (20h)
-Database opzetten (10h)
+* HTML en indeling (8h)
+* CSS responsive & styling (10h)
+* Client side JS (20h)
+* Server/ Node JS (20h)
+* Database opzetten (10h)
 
 ## Back-end
 
