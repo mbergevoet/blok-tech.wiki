@@ -15,4 +15,8 @@
 * Mensen matchen op hobby's
 * Huisdieren gebruiken om mensen te laten matchen
 
-# Desk research
+# Research
+
+## Benchmark
+
+## Style Guide
