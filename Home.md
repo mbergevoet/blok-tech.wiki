@@ -117,6 +117,7 @@ Als Ik een profiel heb met mijn hobby's en interesses wil ik mensen met de zelfd
 Ik heb profielen nodig op de site met informatie er in over de desbetreffende persoon.
 Het algorithme doet een voorstel en op basis van de foto en de interesses en die kun je als gebruiker bevestigen of afwijzen.
 
+#### HTML
 ```html
 <section class ="profiel container">
    <figure>
@@ -134,7 +135,8 @@ Het algorithme doet een voorstel en op basis van de foto en de interesses en die
    </p> //informatie dat in de database wordt opgeslagen
 </section>
 ```
-Profiel informatie word in een array opgeslagen en die met filter functies ophalen en die matchen met andere informatie in andere profielen. 
+#### Javascript
+Profiel informatie word in een array opgeslagen die vervolgens in de database komt. Die array's worden gefilterd met een js functie die de matches ophaalt en toont aan de gebruiker die vervolgens kan goedkeuren. 
 
 ## Back-end
 
