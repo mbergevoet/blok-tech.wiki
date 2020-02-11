@@ -114,15 +114,28 @@ Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
 Als Ik een profiel heb met mijn hobbie's en specificaties wil ik mensen met de zelfde interesses zien zodat ik iemand kan ontmoeten met de zelfde interesses en ik beter pas bij die gene.
 
 ### HTML CSS JavaScript Breakdown
-Ik heb profielen nodig 
+Ik heb profielen nodig op de site met informatie er in over de desbetreffende persoon.
+Het algorithme doet een voorstel en op basis van de foto en de interesses en die kun je als gebruiker bevestigen of afwijzen.
+
 ```html
-<section class = "profiel container">
----<figure>
-------<img></img>
-</figure>
----<p>Bio informatie</p>
+<section class ="profiel container">
+   <figure>
+      <img><a url ="profile.png"></a></img>
+      <figcaption>Jan van dijk</figcaption>
+   </figure>
+   <p>
+      <ul>
+         <li>interesse 1</li>
+         <li>interesse 2</li>
+         <li>interesse 3</li>
+         <li>interesse 4</li>
+         <li>interesse 5</li>
+      </ul>
+   </p> //informatie dat in de database wordt opgeslagen
 </section>
 ```
+Profiel informatie word in een array opgeslagen en die met filter functies ophalen en die matchen met andere informatie in andere profielen. 
+
 
 
 ## Back-end
