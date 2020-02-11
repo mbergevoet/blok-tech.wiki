@@ -110,6 +110,21 @@ Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
 
 ## Front-end
 
+### Jobstory
+Als Ik een profiel heb met mijn hobbie's en specificaties wil ik mensen met de zelfde interesses zien zodat ik iemand kan ontmoeten met de zelfde interesses en ik beter pas bij die gene.
+
+### HTML CSS JavaScript Breakdown
+Ik heb profielen nodig 
+```html
+<section class = "profiel container">
+---<figure>
+------<img></img>
+</figure>
+---<p>Bio informatie</p>
+</section>
+```
+
+
 ## Back-end
 
 ## Project Tech
