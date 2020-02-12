@@ -105,6 +105,21 @@ E-matching: Alleen voor serieuze relaties. Je geeft zelf aan naar wat je opzoek 
 Tinder: Voor serieuze relaties maar vooral voor korte ontmoetingen. Je swiped door een kaarten stapel naar links of rechts om iemand te liken of af te wijzen. Je kunt de leeftijd en afstand kiezen waarop je mensen wilt zien in de kaarten stapel.
 Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
 
+## Style guide
+### Amat'ch
+### Kleuren
+* #D84A05
+* #A26563
+* #FCAA67
+* #E1D89F
+* #F6D35F
+
+### Logo
+https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441
+
+### Font
+Circular std
+
 
 # Week 2
 
