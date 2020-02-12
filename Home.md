@@ -116,6 +116,7 @@ Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
 
 ### Logo
 https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441
+https://studio.tailorbrands.com/business/42990040/wizard/edit/typeface/font?currentId=2647397350&logosStepId=262296821&origBrandVersionId=2647384789&originalIndex=0&type=text
 
 ### Font
 Circular std
