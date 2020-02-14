@@ -1,9 +1,4 @@
-## Welkom bij de blok-tech wiki van Merlijn!
-#
-##
-### Klik op de drie subpagina's in de sidebar ---------------------------------------->
-
-
+# Welkom bij de blok-tech wiki van Merlijn!
 # Week 1
 
 ## JS Bootcamp
