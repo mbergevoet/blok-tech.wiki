@@ -104,8 +104,10 @@ Wanneer een variabele/function/object/array wordt aangeroepen voordat hij gedefi
 * Lexa: Is ook een dating website voor serieuze relaties. Je kunt hier onder andere ook swipen op matches maar ook een gedetailleerde zoekfunctie om passende profielen te vinden. Lexa bied ook singels avonden/borrels aan om je kans op succes te vergroten. Vervolgens kun je dan berichten naar elkaar sturen om elkaar zo beter te leren kennen.
 * Our time: Is een dating site voor mensen van 50+. Het is onderdeel van Lexa. Het gaat bij deze "datingservice" vooral over mensen met dezelfde interesses vinden. Ourtime organiseerd net als bij Lexa activiteiten voor 50 plussers om andere leden persoonlijk te ontmoeten. 
 * Pepper: Is geen conventionele dating website. Bij Pepper gaat het vooral om foto's van de mensen die er lid van zijn. Als profiel maak je een foto collage van dingen die je leuk vind en dat moet een goed beeld geven van jou als persoon. "Een afbeelding zegt meer dan 100 woorden". Ook schrijf je nog een kleine bio bij je profiel. Volgens pepper zijn andere dating services niet diepgaand genoeg en dat is juist wat ze hier wel willen creëren.
-* Zoosk: 
-* Victoria Milan: 
+* Zoosk: Is een toegankelijke dating app/website. Je maakt een profiel en door het slimme algoritme dat er achter zit stelt de app automatisch mensen voor die goed bij je passen. Dit is het belangrijkste "verkooppunt" van Zoosk, je acties brengen meer te weeg dan woorden.  
+* Victoria Milan: Is meer een koppen service voor affaires. Mensen die hier op zitten zijn direct en eerlijk en hebben geen zin in dating spelletjes. Je kunt zoeken naar mensen in je buurt net als Tinder. Anonimiteit staat hoog bij Victoria Milan en de afstand die je ziet staan bij het profiel van iemand wordt altijd hoger geschat zodat het nog anoniemer te maken. 
+
+### Serieuze Dating apps
 
 ## Style guide
 ### Amat'ch
