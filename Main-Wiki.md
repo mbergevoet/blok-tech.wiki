@@ -122,7 +122,10 @@ Wanneer een variabele/function/object/array wordt aangeroepen voordat hij gedefi
 * #F6D35F
 
 ### Logo
+
+[alt text](https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441 "Logo Dating App")
 https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441
+
 https://studio.tailorbrands.com/business/42990040/wizard/edit/typeface/font?currentId=2647397350&logosStepId=262296821&origBrandVersionId=2647384789&originalIndex=0&type=text
 
 ### Font
