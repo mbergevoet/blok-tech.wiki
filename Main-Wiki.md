@@ -110,7 +110,9 @@ Wanneer een variabele/function/object/array wordt aangeroepen voordat hij gedefi
 ### Serieuze Dating apps
 
 ## Style guide
-### Amat'ch
+
+### Dating app naam: Amat'ch
+
 ### Kleuren
 * #D84A05
 * #A26563
