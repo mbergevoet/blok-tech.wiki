@@ -135,7 +135,7 @@ Circular std
 ## Front-end
 
 ### Jobstory
-Als Ik een profiel heb met mijn hobby's en interesses wil ik mensen met de zelfde interesses kunnen opzoeken en matchen of afwijzen zodat ik iemand kan ontmoeten met de zelfde interesses en ik beter pas bij die gene.
+Wanneer ik een profiel heb met mijn hobby's en interesses wil ik mensen met dezelfde interesses kunnen opzoeken, vinden en matchen zodat ik iemand kan ontmoeten met overeenkomende interesses en we beter bij elkaar passen.
 
 ### HTML CSS JavaScript Breakdown
 Ik heb profielen nodig op de site met informatie er in over de desbetreffende persoon.
