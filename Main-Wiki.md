@@ -135,7 +135,7 @@ Circular std
 ## Front-end
 
 ### Jobstory
-Wanneer ik een profiel heb met mijn hobby's en interesses wil ik mensen met dezelfde interesses kunnen opzoeken, vinden en matchen zodat ik iemand kan ontmoeten met overeenkomende interesses en we beter bij elkaar passen.
+Wanneer ik een profiel heb aangemaakt met mijn hobby's en interesses wil ik mensen met dezelfde interesses kunnen opzoeken, vinden en matchen zodat ik iemand kan ontmoeten met overeenkomende interesses en we beter bij elkaar passen.
 
 ### HTML CSS JavaScript Breakdown
 Ik heb profielen nodig op de site met informatie er in over de desbetreffende persoon.
@@ -194,11 +194,22 @@ Modules kun je gebruiken voor promises. Je deelt je code op in losse bestanden e
 # Week 3
 
 ## Front-end
+Progressive disclosure 
+Progressive enhancement
 
 ## Back-end
+EJS en templating
 
 ## Project Tech
+###Feedback code van eerste statische prototype
+Zoek functie met hobby voorkeuren
+En op de resultaten pagina ook nog filters toeveogen
+Gebruik Checkboxes voor de hobby keuzes in plaats van invoer velden.
+Categorieen van hobbys met progressive disclosure
+Vaste lijst van hobbys
 
+
+Geef aan waar je progressive enhancement 
 # Week 4
 
 ## Front-end
