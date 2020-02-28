@@ -201,13 +201,27 @@ Progressive enhancement
 EJS en templating
 
 ## Project Tech
-###Feedback code van eerste statische prototype
+### Feedback code van eerste statische prototype
 Zoek functie met hobby voorkeuren
 En op de resultaten pagina ook nog filters toeveogen
 Gebruik Checkboxes voor de hobby keuzes in plaats van invoer velden.
 Categorieen van hobbys met progressive disclosure
 Vaste lijst van hobbys
 
+### Linters onderzoek
+Linters like JSLint or JSHint can detect potential bugs, as well as code that is difficult to maintain. Since linters are automated tools running them doesn't require manual work once they've been set up.
+
+```js
+Lint(
+  filename = source_file$filename,
+  line_number = parsed$line1,
+  column_number = parsed$col1,
+  type = "style",
+  message = "Use <-, not =, for assignment.",
+  line = source_file$lines[parsed$line1],
+  linter = "assignment_linter"
+  )
+```
 
 Geef aan waar je progressive enhancement 
 # Week 4
