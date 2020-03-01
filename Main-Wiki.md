@@ -202,11 +202,11 @@ EJS en templating
 
 ## Project Tech
 ### Feedback code van eerste statische prototype
-1. Hou de zoek functie simpel voor een eerste hobby voorkeuren en gebruik daarna filters op de resultaten pagina.
-1. Gebruik Checkboxes voor de hobby keuzes in plaats van invoer velden, dat is makkelijker voor later met de database.
-1. Categorieen van hobby's kun je met progressive disclosure.
-1. Maak een vaste lijst van hobby's waar gebruikers uit kunnen kiezen.
-1. Geef aan waar je progressive enhancement gebruikt en hoe het de ervaring dus verrijkt.
+* Hou de zoek functie simpel voor een eerste hobby voorkeuren en gebruik daarna filters op de resultaten pagina.
+* Gebruik Checkboxes voor de hobby keuzes in plaats van invoer velden, dat is makkelijker voor later met de database.
+* Categorieen van hobby's kun je met progressive disclosure.
+* Maak een vaste lijst van hobby's waar gebruikers uit kunnen kiezen.
+* Geef aan waar je progressive enhancement gebruikt en hoe het de ervaring dus verrijkt.
 
 ### Linters onderzoek
 van eslint.org
