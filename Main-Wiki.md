@@ -188,13 +188,16 @@ Profiel informatie word in een object of array opgeslagen die vervolgens in de d
 Modules kun je gebruiken voor promises. Je deelt je code op in losse bestanden en die kun je hergebruiken met behulp van een promise.
 
 ## Project Tech
-### Benchmark
-### Styleguide
+Statische prototype maken.
 
 # Week 3
 
 ## Front-end
-Progressive disclosure 
+* Een pagina waarin je progressive disclosure binnen je feature uitlegt
+* Een pagina waarin je progressive enhancement binnen je feature uitlegt
+
+Progressive disclosure is het voorkomen van een overvloed aan content en opties aan gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt bijvoorbeeld kan het zijn dat er dan meer opties te voorschijn komen (nog meer checkboxes of tekst velden). Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar het over gaat. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica achter. Door middel van progressive disclosure wordt de gebruiker in kleine stapjes door een proces geleid door steeds kleine beetjes content/informatie voor geschoteld te blijven.
+
 Progressive enhancement
 
 ## Back-end
