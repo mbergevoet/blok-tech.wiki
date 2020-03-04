@@ -272,10 +272,27 @@ In de les hebben we behandeld hoe je een js functie kunt schrijven die kijkt hoe
 EJS bestanden serveren aan de client en html opsplitsen in partials en die inladen als één geheel.
 Data toevoegen en verwijderen van de server. 
 
+Om het doorsturen van data aan de server makkelijker te maken heb ik twee nieuwe npm modules geinstalleerd; slug en body-parser. 
+
 Middleware functions zijnfunctions die toegang hebben tot het request object (req), hetresponse object (res), en de volgende middleware function in de request-response cycle van de applicatie. De volgende middleware function wordt meestal aangeduid met een variabele met de naam 'next'.
 
 ## Project Tech
-Filters toegevoegd aan de resultaat pagina 
+Ik heb filters toegevoegd aan de resultaat pagina en functionaliteit gehaalt uit het eerste zoek formulier. Gebruikers vinden het makkelijker om te filteren dan op iets te zoeken waarvan ze niet zeker weten wat ze zoeken.
+
+Ik voeg deze lijst met hobby soorten toe in de filter balk
+* Sport
+* Outdoor
+* Muziek
+* Koken
+* Dans
+* Lezen
+* Gamen
+* Development
+* Film
+* Fotografie
+* DIY
+* Huisdieren
+* Sociale Media
 
 # Week 5
 
