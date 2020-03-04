@@ -199,7 +199,8 @@ Statische prototype maken.
 ### Progressive disclosure 
 Het voorkomen van een overvloed aan content en opties aan gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt bijvoorbeeld kan het zijn dat er dan meer opties te voorschijn komen (nog meer checkboxes of tekst velden). Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar het over gaat. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica achter. Door middel van progressive disclosure wordt de gebruiker in kleine stapjes door een proces geleid door steeds kleine beetjes content/informatie voor geschoteld te blijven.
 
-### Progressive enhancement is het bevorderen van de gebruikservaring met behulp van css en js. De app moet namelijk ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML.
+### Progressive enhancement 
+Het bevorderen van de gebruikservaring met behulp van css en js. De app moet namelijk ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML.
 
 ### Toepassing
 Ik gebruik progressive disclosure in mijn zoek functie en in mijn filter functie op de resultaten pagina.
@@ -265,13 +266,14 @@ assignment_linter <- function(source_file) {
 # Week 4
 
 ## Front-end
+In de les hebben we behandeld hoe je een js functie kunt schrijven die kijkt hoe veel elementen van een bepaalde soort er in een document zitten en die elementen terug geeft in een array. 
 
 ## Back-end
 EJS bestanden serveren aan de client en html opsplitsen in partials en die inladen als één geheel.
-Data toevoegen en verwijderen van de server.
+Data toevoegen en verwijderen van de server. 
 
 ## Project Tech
-Filters toegevoegd aan 
+Filters toegevoegd aan de resultaat pagina 
 
 # Week 5
 
