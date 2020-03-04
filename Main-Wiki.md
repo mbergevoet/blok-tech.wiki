@@ -274,12 +274,12 @@ Data toevoegen en verwijderen van de server.
 
 Om het doorsturen van data aan de server makkelijker te maken heb ik twee nieuwe npm modules geinstalleerd; slug en body-parser. 
 
-Middleware functions zijnfunctions die toegang hebben tot het request object (req), hetresponse object (res), en de volgende middleware function in de request-response cycle van de applicatie. De volgende middleware function wordt meestal aangeduid met een variabele met de naam 'next'.
+Middleware functions zijn functions die toegang hebben tot het request object (req), hetresponse object (res), en de volgende middleware function in de request-response cycle van de applicatie. De volgende middleware function wordt meestal aangeduid met een variabele met de naam 'next'.
 
 ## Project Tech
 Ik heb filters toegevoegd aan de resultaat pagina en functionaliteit gehaalt uit het eerste zoek formulier. Gebruikers vinden het makkelijker om te filteren dan op iets te zoeken waarvan ze niet zeker weten wat ze zoeken.
 
-Ik voeg deze lijst met hobby soorten toe in de filter balk
+Ik voeg deze lijst met hobby soorten toe in de filter balk aan de hand van de feedback van vorige week
 * Sport
 * Outdoor
 * Muziek
