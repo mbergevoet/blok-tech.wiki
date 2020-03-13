@@ -223,6 +223,8 @@ van smashingmagazine.com & dev.to
 
 
 ## Back-end
+
+### Templating
 EJS is een templating engine waarmee je je HTML kunt opdelen in delen en inladen. EJS is bijna het zelfde als HTML maar heeft meer functionaliteiten. Één daarvan is het kunnen 'includen' en inladen van kleinere ejs bestanden. Je kunt kleine stukjes HTML in een ander bestand schrijven en die hergebruiken. Je kunt bijvoorbeeld een formulier in een appart ejs bestand zetten zodat je die dus kan hergebruiken op verschillende pagina's. Je hoeft dan niet steeds de zelfde code opnieuw in schrijven. Het enige dat nodig is is één simpele regel code.
 ```html
 <%- include('example') %>
@@ -232,6 +234,14 @@ Met EJS kun je ook data invoegen vanuit een database of json bestand. Je ejs bes
 <%= data[index].attrubuteOne%>
 ```
 <% tags gebruikt ejs om dingen toe te voegen. Als je content wilt renderen op een pagina gebruik je <%=. Als je een ander ejs bestand wilt includen in je index gebruik je <%-. En als je js wilt invoegen gebruik je alleen <%.
+
+### HTTP 
+Er zijn verschillende HTTP codes die de status van bepaalde processen laten zien.
+* 1xx zijn om te informeren
+* 2xx zijn om succes en conformatie aan te geven
+* 3xx zijn om een omleiding (redirection) aan te geven
+* 4xx zijn om errors aan te geven die plaats vinden bij de gebruiker
+* 5xx zijn om errors aan te geven die plaats vinden op de server
 
 ## Project Tech
 ### Feedback code van eerste statische prototype
@@ -340,6 +350,9 @@ Ik voeg deze lijst met hobby soorten toe in de filter balk aan de hand van de fe
 ### Prototypes in JavaScript
 
 ### Hoisting
+"Functies en variabelen zijn hoisted (letterlijk: "getakeld" of "omhoog gehesen") in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
+Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt."
+Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 ### Closures
 
