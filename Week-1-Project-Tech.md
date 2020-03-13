@@ -1,0 +1,52 @@
+## Project Tech
+
+### Brainstormen over dating app functies
+* Mensen ontmoeten op basis van hobbies, sport, muziek, huisdieren etc.
+* Baasjes van dieren elkaar laten ontmoeten
+* "Dating" om nieuwe vrienden te maken, dus zonder liefde
+* Vrienden koppelen via het game platform steam
+* Op basis van een quiz mensen laten matchen
+* Een dilemma voorleggen aan mensen en ze laten matchen als ze like-minded zijn of dus het zelfde antwoord op het dilemma hebben gegeven
+* "Dating" voor sugar-daddy's/sugar-baby's
+* "Dating" waarbij je matched en dan voor elkaar gaat koken op de eerste date
+* "Married at first sight" date/ Blind date
+* Matchen op basis van film smaak en dan naar een film van dat genre als eerste date
+
+### Features
+* Persoonlijke quiz en mensen matchen als ze de zelfde antwoorden hadden
+* Mensen matchen op hobby's
+* Huisdieren gebruiken om mensen te laten matchen
+
+## Benchmark
+### Kenmerken van bestaande dating apps
+* E-matching: Alleen voor serieuze relaties. Je geeft zelf aan naar wat je opzoek bent en maakt zelf de matches. De organisatie van E-matching kan jou ook tips en adviezen geven of je kunt een "DatingPro" inschakelen.
+* Tinder: Voor serieuze relaties maar vooral voor korte ontmoetingen. Je swiped door een kaarten stapel naar links of rechts om iemand te liken of af te wijzen. Je kunt de leeftijd en afstand kiezen waarop je mensen wilt zien in de kaarten stapel. Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
+* TheInnerCircle: Is een meer exclusievere dating app waar gebruikers die willen deelnemen worden gescreened om toe gelaten te worden. Je kunt kiezen om te swipen of kiezen voor een grid waar alle matches in staan. Je kunt advies krijgen op je profiel om meer matches te scoren en InnerCirle bied zelfs suggesties voor een date locatie zoals restaurants, bars en koffietentjes.
+* Parship: Iets meer een standaard dating website voor serieuze relaties en alleen voor hogeropgeleiden. De leeftijd van de doelgroep ligt dan ook wat hoger dan bij Tinder bijvoorbeeld maar wel onder de 30. Je doet aan het begin een persoonlijkheidstest en op basis daarvan krijg je de best passende personen te zien om mee in contact te komen. Ook hier kun je advies krijgen van professionals op het gebied van daten. Het is wel een betaalde website.
+* Happn: Hier kun je machten met mensen waarmee je het pad hebt gekruist. De app registreert als mensen bij elkaar in de buurt zijn geweest en geeft je dan een optie om die persoon te accepteren of af te wijzen. 
+* Lexa: Is ook een dating website voor serieuze relaties. Je kunt hier onder andere ook swipen op matches maar ook een gedetailleerde zoekfunctie om passende profielen te vinden. Lexa bied ook singels avonden/borrels aan om je kans op succes te vergroten. Vervolgens kun je dan berichten naar elkaar sturen om elkaar zo beter te leren kennen.
+* Our time: Is een dating site voor mensen van 50+. Het is onderdeel van Lexa. Het gaat bij deze "datingservice" vooral over mensen met dezelfde interesses vinden. Ourtime organiseerd net als bij Lexa activiteiten voor 50 plussers om andere leden persoonlijk te ontmoeten. 
+* Pepper: Is geen conventionele dating website. Bij Pepper gaat het vooral om foto's van de mensen die er lid van zijn. Als profiel maak je een foto collage van dingen die je leuk vind en dat moet een goed beeld geven van jou als persoon. "Een afbeelding zegt meer dan 100 woorden". Ook schrijf je nog een kleine bio bij je profiel. Volgens pepper zijn andere dating services niet diepgaand genoeg en dat is juist wat ze hier wel willen creëren.
+* Zoosk: Is een toegankelijke dating app/website. Je maakt een profiel en door het slimme algoritme dat er achter zit stelt de app automatisch mensen voor die goed bij je passen. Dit is het belangrijkste "verkooppunt" van Zoosk, je acties brengen meer te weeg dan woorden.  
+* Victoria Milan: Is meer een koppen service voor affaires. Mensen die hier op zitten zijn direct en eerlijk en hebben geen zin in dating spelletjes. Je kunt zoeken naar mensen in je buurt net als Tinder. Anonimiteit staat hoog bij Victoria Milan en de afstand die je ziet staan bij het profiel van iemand wordt altijd hoger geschat zodat het nog anoniemer te maken. 
+
+### Serieuze Dating apps
+
+## Style guide
+
+### Dating app naam: Amat'ch
+
+### Kleuren
+* #C9E5FF
+* #FFE6ED
+* #000000
+* #FFFFFF
+
+### Logo
+
+![alt text](https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441 "Logo Dating App")
+
+Logo website: https://studio.tailorbrands.com/business/42990040/wizard/edit/typeface/font?currentId=2647397350&logosStepId=262296821&origBrandVersionId=2647384789&originalIndex=0&type=text
+
+### Font
+Circular std
