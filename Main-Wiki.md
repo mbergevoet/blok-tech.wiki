@@ -114,11 +114,10 @@ Wanneer een variabele/function/object/array wordt aangeroepen voordat hij gedefi
 ### Dating app naam: Amat'ch
 
 ### Kleuren
-* #D84A05
-* #A26563
-* #FCAA67
-* #E1D89F
-* #F6D35F
+* #C9E5FF
+* #FFE6ED
+* #000000
+* #FFFFFF
 
 ### Logo
 
@@ -304,6 +303,9 @@ $('body').click(function(event) {
   }
 });
 ```
+### High order functions
+Moeten worden gebruikt voor mijn jobstory. Een high order function is een function die andere functions als argument kan gebruiken of kan returnen. De onderliggende reden waarom dit handig is is omdat als je een groot en complex script gaat schrijven je code wilt kunnen hergebruiken en opdelen in kleinere stukjes zodat het makkelijker wordt om bugs te vinden en verhelpen. Je gaat je code als het ware abstract maken door er over na te denken als acties en niet alleen in waarden.
+Brond: https://eloquentjavascript.net/05_higher_order.html
 
 ## Back-end
 EJS bestanden serveren aan de client en html opsplitsen in partials en die inladen als één geheel.
@@ -314,7 +316,7 @@ Om het doorsturen van data aan de server makkelijker te maken heb ik twee nieuwe
 Middleware functions zijn functions die toegang hebben tot het request object (req), hetresponse object (res), en de volgende middleware function in de request-response cycle van de applicatie. De volgende middleware function wordt meestal aangeduid met een variabele met de naam 'next'.
 
 ## Project Tech
-Ik heb filters toegevoegd aan de resultaat pagina en functionaliteit gehaalt uit het eerste zoek formulier. Gebruikers vinden het makkelijker om te filteren dan op iets te zoeken waarvan ze niet zeker weten wat ze zoeken.
+Ik heb filters toegevoegd aan de resultaat pagina en functionaliteit gehaald uit het eerste zoek formulier. Gebruikers vinden het makkelijker om te filteren dan op iets te zoeken waarvan ze niet zeker weten wat ze zoeken.
 
 Ik voeg deze lijst met hobby soorten toe in de filter balk aan de hand van de feedback van vorige week
 * Sport
@@ -335,7 +337,17 @@ Ik voeg deze lijst met hobby soorten toe in de filter balk aan de hand van de fe
 
 ## Front-end
 
+### Prototypes in JavaScript
+
+### Hoisting
+
+### Closures
+
 ## Back-end
+
+### MongoDB
+Nu ik een client side server heb geschreven en daarin data heb toegevoegd,  verwijderd en veranderd is het nu de bedoeling dat ik met MongoDB een database ga hosten met Atlas en die koppelt zal worden aan mijn server en de data zal opslaan die daar in gaat. Atlas is een gratis service die MongoDB aanbied samen met hun UI Compass. Daarmee kun je bijvoorbeeld json bestanden uploaden naar de server en nieuw collections aamaken om data in te stoppen. 
+Om te kunnen verbinden met je Mongodb database heeft de server, de port, host en de database naam nodig. Die haalt de server uit een .env bestand en met een functie kan de server de URL "bouwen" en een verbinding maken met de MongoDB Atlas database.
 
 ## Project Tech
 
