@@ -1,5 +1,6 @@
-# Templating
+# EJS & Templating
 EJS is een templating engine waarmee je je HTML kunt opdelen in delen en inladen. EJS is bijna het zelfde als HTML maar heeft meer functionaliteiten. Één daarvan is het kunnen 'includen' en inladen van kleinere ejs bestanden. Je kunt kleine stukjes HTML in een ander bestand schrijven en die hergebruiken. Je kunt bijvoorbeeld een formulier in een appart ejs bestand zetten zodat je die dus kan hergebruiken op verschillende pagina's. Je hoeft dan niet steeds de zelfde code opnieuw in schrijven. Het enige dat nodig is is één simpele regel code.
+
 ```html
 <%- include('example') %>
 ```
