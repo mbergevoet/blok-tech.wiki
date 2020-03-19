@@ -5,3 +5,8 @@ Bron: https://www.thegeekstuff.com/2014/01/sql-vs-nosql-db/
 
 # MongoDB
 Nu ik een client side server heb geschreven en daarin data heb toegevoegd, verwijderd en veranderd is het nu de bedoeling dat ik met MongoDB een database ga hosten met Atlas en die koppelt zal worden aan mijn server en de data zal opslaan die daar in gaat. Atlas is een gratis service die MongoDB aanbied samen met hun UI Compass. Daarmee kun je bijvoorbeeld json bestanden uploaden naar de server en nieuw collections aamaken om data in te stoppen. Om te kunnen verbinden met je Mongodb database heeft de server, de port, host en de database naam nodig. Die haalt de server uit een .env bestand en met een functie kan de server de URL "bouwen" en een verbinding maken met de MongoDB Atlas database.
+
+# Sessions
+Dit is een manier waarop je data die is ingevoerd door de gebruiker tijdelijk kunt opslaan in de browser. Zo kun je de inlog gegevens van een gebruiker tijdelijk opslaan en de server zo schrijven dat hij de komende paar minuten niet weer opnieuw hoeft in te loggen als de pagina wordt gerefreshed. Ik wil een session gaan gebruiken in mijn feature om een bepaalde filter optie tijdelijk op te slaan. De server moet checken of er al een filter is ingevoerd als je terug zou gaan naar het zoek formulier, als dat het geval is 'route' de server je gelijk weer terug naar de pagina waarop de resultaten worden gerenderd. 
+
+Bron: Slides en lessen
