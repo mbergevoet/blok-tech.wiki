@@ -18,7 +18,7 @@
 * Huisdieren gebruiken om mensen te laten matchen
 
 ## Benchmark
-### Kenmerken van bestaande dating apps
+### Bestaande dating apps
 * **E-matching**: Alleen voor serieuze relaties en voor hogeropgeleiden. Je geeft zelf aan naar wat je opzoek bent en maakt zelf de matches. De organisatie van E-matching kan jou ook tips en adviezen geven of je kunt een "DatingPro" inschakelen.
 
 ***
