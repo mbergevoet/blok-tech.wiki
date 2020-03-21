@@ -30,23 +30,26 @@
 * Zoosk: Is een toegankelijke dating app/website. Je maakt een profiel en door het slimme algoritme dat er achter zit stelt de app automatisch mensen voor die goed bij je passen. Dit is het belangrijkste "verkooppunt" van Zoosk, je acties brengen meer te weeg dan woorden.  
 * Victoria Milan: Is meer een koppen service voor affaires. Mensen die hier op zitten zijn direct en eerlijk en hebben geen zin in dating spelletjes. Je kunt zoeken naar mensen in je buurt net als Tinder. Anonimiteit staat hoog bij Victoria Milan en de afstand die je ziet staan bij het profiel van iemand wordt altijd hoger geschat zodat het nog anoniemer te maken. 
 
-### Serieuze Dating apps
-
 ## Style guide
 
 ### Dating app naam: Amat'ch
 
 ### Kleuren
-* #C9E5FF
-* #FFE6ED
-* #000000
-* #FFFFFF
+![Imgur](https://i.imgur.com/KpGsmsf.png =200x200)
+<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
+
 
 ### Logo
 
 ![alt text](https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441 "Logo Dating App")
 
+![Imgur](https://i.imgur.com/keP4Bmt.png "logo v2")
+
 Logo website: https://studio.tailorbrands.com/business/42990040/wizard/edit/typeface/font?currentId=2647397350&logosStepId=262296821&origBrandVersionId=2647384789&originalIndex=0&type=text
 
 ### Font
-Circular std
+
+![Imgur](https://i.imgur.com/LkW4ELK.png "fonts")
