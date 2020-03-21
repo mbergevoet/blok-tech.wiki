@@ -35,18 +35,20 @@
 ### Dating app naam: Amat'ch
 
 ### Kleuren
-![Imgur](https://i.imgur.com/KpGsmsf.png =200x200)
+<img src="https://i.imgur.com/KpGsmsf.png" alt="drawing" width="200"/>
 <img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
-<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
-<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
-<img src="https://i.imgur.com/F8SKRc0.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/yHEbi7p.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/d34VKml.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/VCLOXKS.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/LuoPyry.png" alt="drawing" width="200"/>
 
 
 ### Logo
 
 ![alt text](https://dewey.tailorbrands.com/production/brand_version_mockup_image/350/2647397350_67703c31-6ea7-4f60-bea4-ac63c0585b62.png?cb=1581506441 "Logo Dating App")
 
-![Imgur](https://i.imgur.com/keP4Bmt.png "logo v2")
+<img src="https://i.imgur.com/keP4Bmt.png" alt="drawing" width="300"/>
+
 
 Logo website: https://studio.tailorbrands.com/business/42990040/wizard/edit/typeface/font?currentId=2647397350&logosStepId=262296821&origBrandVersionId=2647384789&originalIndex=0&type=text
 
