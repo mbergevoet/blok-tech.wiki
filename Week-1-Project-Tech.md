@@ -54,4 +54,5 @@ Logo website: https://studio.tailorbrands.com/business/42990040/wizard/edit/type
 
 ### Font
 
-![Imgur](https://i.imgur.com/LkW4ELK.png "fonts")
+<img src="https://i.imgur.com/LkW4ELK.png" alt="fonts" width="300"/>
+
