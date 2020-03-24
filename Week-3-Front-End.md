@@ -13,16 +13,16 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 
 # Code principes
 ## HTML
-1. Goede indentatie
-1. Juist geneste tags
-1. Zinnige namen voor classes/id's met camelCase
+1. **Goede indentatie**
+1. **Juist geneste tags**
+1. **Zinnige namen voor classes/id's met camelCase**
 van smashingmagazine.com
 ## CSS
-1. Gebruik shorthand
-1. DRY (dont repeat yourself)
-1. Niet te veel "Overriding chains" gebruiken
+1. **Gebruik shorthand** bijvoorbeeld margin: 1rem 2rem; i.p.v. margin-right: 0.5rem; margin-bottom: 1rem;
+1. **DRY** dont repeat yourself
+1. **Niet te veel "Overriding chains" gebruiken** dus niet opnieuw properties toekennen hoe gedetaileerder je styling wordt
 van smashingmagazine.com & dev.to
 ## JS
-1. Zinnige namen gebruiken voor variabelen en functies
-1. Laat functies één ding doen
-1. Gebruik const voor variabelen die niet veranderen
+1. **Zinnige namen gebruiken voor variabelen en functies**
+1. **Laat functies één ding doen** zodat je ze kan hergebruiken
+1. **Gebruik const voor variabelen die niet veranderen** es6 notatie
