@@ -25,6 +25,11 @@
 
 * **Tinder**: Voor serieuze relaties maar vooral voor korte ontmoetingen. Je swiped door een kaarten stapel naar links of rechts om iemand te liken of af te wijzen. Je kunt de leeftijd en afstand kiezen waarop je mensen wilt zien in de kaarten stapel. Het swipen gaat vooral op uiterlijk maar je kunt ook tekst in de bio toevoegen.
 
+<img src="https://i.imgur.com/BxAgPa4.jpg" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/ngVjzrN.jpg" alt="drawing" width="300"/>
+<br>
+Tinder gebruikt je huidige locatie en na het instellen van je "range" worden op basis daar van matches gezocht. 
+
 ***
 
 * **TheInnerCircle**: Is een meer exclusievere dating app waar gebruikers die willen deelnemen worden gescreened om toe gelaten te worden. Je kunt kiezen om te swipen of kiezen voor een grid waar alle matches in staan. Je kunt advies krijgen op je profiel om meer matches te scoren en InnerCirle bied zelfs suggesties voor een date locatie zoals restaurants, bars en koffietentjes.
