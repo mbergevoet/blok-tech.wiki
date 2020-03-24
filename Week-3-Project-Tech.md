@@ -24,9 +24,11 @@ Voor het linten gebruik ik nu eslint.
 
 ## ESLint
 ESLint is één van de meest gebruikte linters die er zijn en is dan ook al ingebouwd in de meeste code editors. Maar je kunt hem ook installeren met npm. Daarvoor moet je de volgende commando's in je command prompt uitvoeren.
+<br>
 `npm install eslint`
 <br>
 `eslint --init`
+<br>
 ESLint komt dan automatisch in je package.json te staan. Als je ESLint installeerd kun je kiezen uit code conventies van verschillende grote bedrijven zoals Google en AirBnB. Maar als je niet alle instellingen wilt houden moet je de lint 'rules' zelf toevoegen of aanpassen in het .eslintrc.json bestand dan ook automatisch word gegenereerd als je ESLint installeerd.
 Bron: https://eslint.org/
 
