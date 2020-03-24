@@ -24,7 +24,7 @@ Bron: https://gomakethings.com/javascript-linters/
 Voor het linten gebruik ik nu eslint.
 
 ## ESLint
-ESLint is één van de meest gebruikte linters die er zijn en is dan ook al ingebouwd in de meeste code editors. Maar je kunt hem ook installeren met npm. Daarvoor moet je de volgende commando's in je command prompt uitvoeren.
+ESLint is één van de meest gebruikte linters die er zijn en is dan ook al ingebouwd in de meeste code editors. Maar je kunt hem ook installeren met npm. Daarvoor moet je de volgende commando's in je command prompt uitvoeren. Let wel, dit moet wel in de map of repository vanuit waar je werkt.
 <br>
 `npm install eslint`
 <br>
