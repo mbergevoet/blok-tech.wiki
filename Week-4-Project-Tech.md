@@ -27,4 +27,5 @@ Ook heb ik meer content toegevoegd aan de resultaten pagina. Dus als je daar hee
 
 ***
 <img src="https://i.imgur.com/Ju9CVu7.png" width="700"/>
+
 ***
