@@ -20,10 +20,12 @@ Met `add .` selecteer je alle mappen en bestanden in de map waar je op dat momen
 # Statische prototype
 Ik ben begonnen aan mijn html en css voor de interface van mijn feature. Ik ben begonnen met het maken van de navigatie. Die heb ik eerst helemaal responsive gemaakt met behulp van media queries en flex-box. Daarna ben ik begonnen met de eerste versie van het zoek formulier om te kunnen zoeken op hobby's. Ook die heb ik responsive gemaakt en ook een max-width mee gegeven zodat het formulier klein blijft ookal bekijk je hem op desktop. Toen heb ik nog een profiel pagina gemaakt zodat gebruikers kun eigen profiel kunnen zien. 
 
+## Responsive navigatie
 <img src="https://i.imgur.com/k0cZnlx.png" alt="fonts" width="300"/>
 <br>
 <img src="https://i.imgur.com/g0bZyy3.png" alt="fonts" width="500"/>
 <br>
 <img src="https://i.imgur.com/GKXzHEb.png" alt="fonts" width="800"/>
-<br>
+
+## Profiel
 <img src="https://i.imgur.com/pPfo7R9.png" alt="fonts" width="350"/>
