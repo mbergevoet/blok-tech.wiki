@@ -48,3 +48,5 @@ Profiel informatie word in een object of array opgeslagen die vervolgens in de d
 
 <img src="https://i.imgur.com/wFqitY6.jpg" width="300"/>
 <img src="https://i.imgur.com/q5NxSOh.jpg" width="300"/>
+<br>
+Dit zijn mijn eerste ideeën van hoe mijn interface en app er uit moet komen te zien. Ik heb de mobile navigatie en de desktop navigatie geschetst met daar onder hoe ik het zoek formulier zou willen maken. Dan als laatste nog een schetsje van hoe ik de profielen "tiles" wil maken.
