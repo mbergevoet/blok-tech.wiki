@@ -16,11 +16,13 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 1. **Goede indentatie**
 1. **Juist geneste tags**
 1. **Zinnige namen voor classes/id's met camelCase** nummerTwee of verzendKnop
+<br>
 van smashingmagazine.com
 ## CSS
 1. **Gebruik shorthand** bijvoorbeeld `margin: 1rem 2rem;` i.p.v. `margin-right: 0.5rem;` `margin-bottom: 1rem;`
 1. **DRY** dont repeat yourself
 1. **Niet te veel "Overriding chains" gebruiken** dus niet opnieuw properties toekennen hoe gedetaileerder je styling wordt
+<br>
 van smashingmagazine.com & dev.to
 ## JS
 1. **Zinnige namen gebruiken voor variabelen en functies**
