@@ -6,8 +6,10 @@ Hier een paar voorbeelden van commando's
 cd C:/bureaublad
 mkdir Nieuwe map
 md Map1 Map2 Map3
+echo nieuwBestand
+sudo
 ```
-Met `cd` kom je in een andere directory oftewel een andere map . `cd` staat dan ook voor 'change directory'. met `mkdir` maak je een nieuwe map aan in de directory waar je op dat moment in zit.
+Met `cd` kom je in een andere directory oftewel een andere map . `cd` staat dan ook voor 'change directory'. Met `mkdir` maak je een nieuwe map aan in de directory waar je op dat moment in zit. Met `md` kun je meerdere mappen tegelijk aanmapen. Met `echo` kun je een nieuw bestand aanmaken van nul bytes. Met `sudo` kun je commando's uitvoeren die alleen voor 'super users' bedoelt zijn.
 
 ### Git bash commands:
 ```
