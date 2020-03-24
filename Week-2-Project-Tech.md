@@ -24,5 +24,5 @@ Ik ben begonnen aan mijn html en css voor de interface van mijn feature. Ik ben 
 <br>
 <img src="https://i.imgur.com/g0bZyy3.png" alt="fonts" width="500"/>
 <br>
-<img src="https://i.imgur.com/GKXzHEb.png" alt="fonts" width="600"/>
+<img src="https://i.imgur.com/GKXzHEb.png" alt="fonts" width="800"/>
 
