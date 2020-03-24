@@ -15,6 +15,6 @@ Ik voeg deze lijst met hobby soorten toe in de filter balk aan de hand van de fe
 * Huisdieren
 * Sociale Media
 
-
+<img src="https://i.imgur.com/zN8y1cn.png" alt="fonts" width="300"/>
 
 Ook heb ik meer content toegevoegd aan de resultaten pagina. Dus als je daar heen gaat na het zoek formulier  krijg je altijd vier profielen zien. Ik heb deze lijst met 'matches' met flex mooi bij elkaar gezet zodat hij ook responsive is.
