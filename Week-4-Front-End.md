@@ -28,3 +28,6 @@ $('body').click(function(event) {
   }
 });
 ```
+
+## filter, map, reduce
+
