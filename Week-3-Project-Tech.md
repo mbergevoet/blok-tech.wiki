@@ -32,6 +32,7 @@ ESLint is één van de meest gebruikte linters die er zijn en is dan ook al inge
 <br>
 ESLint komt dan automatisch in je package.json te staan. Als je ESLint installeerd kun je verschillende configuraties van code conventies van verschillende grote bedrijven zoals Google en Airbnb. Maar als je niet alle instellingen wilt houden moet je de lint 'rules' zelf toevoegen of aanpassen in het .eslintrc.json bestand dat ook automatisch word gegenereerd als je ESLint installeerd.
 Bron: https://eslint.org/
+<br>
 Dit is een voorbeeld van een paar 'rules' die je kunt toevoegen/aanpassen in je .eslintrc bestand
 ```js
 {
