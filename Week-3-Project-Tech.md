@@ -19,7 +19,8 @@ Een linter is een klein programmatje dat code kan analyseren. En dan voornamelij
 
 ***
 
-Bron: https://gomakethings.com/javascript-linters/: 
+Bron: https://gomakethings.com/javascript-linters/
+<br>
 Voor het linten gebruik ik nu eslint.
 
 ## ESLint
