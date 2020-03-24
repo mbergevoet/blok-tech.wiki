@@ -28,7 +28,7 @@
 <img src="https://i.imgur.com/BxAgPa4.jpg" alt="drawing" width="200"/>
 <img src="https://i.imgur.com/ngVjzrN.jpg" alt="drawing" width="300"/>
 <br>
-Tinder gebruikt je huidige locatie en na het instellen van je "range" worden op basis daar van matches gezocht. 
+Tinder gebruikt je huidige locatie en na het instellen van je "range" worden op basis daar van matches gezocht. Het plaatje rechts is de zero state, er zijn dus geen matches gevonden. Er is ook een handige slider met twee punten waarmee je de leeftijd kunt instellen.  
 
 ***
 
