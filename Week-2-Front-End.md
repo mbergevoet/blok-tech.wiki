@@ -43,3 +43,8 @@ Profiel informatie word in een object of array opgeslagen die vervolgens in de d
 * Client side JS (20h)
 * Server/ Node JS (20h)
 * Database opzetten (10h)
+
+# Wireframe & Wireflow
+
+<img "https://i.imgur.com/wFqitY6.jpg" width="300"/>
+<img "https://i.imgur.com/q5NxSOh.jpg" width="300"/>
