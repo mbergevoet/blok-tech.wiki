@@ -44,7 +44,7 @@ Dit is een voorbeeld van een paar 'rules' die je kunt toevoegen/aanpassen in je 
         "no-unused-vars": 0,
         "prefer-const": "error",
         "no-var": 1,
-        "quotes": ["error", "single"],
+        "quotes": ["error", "double"],
         "semi": [2, "always"]
     }
 }
