@@ -6,31 +6,42 @@
 * Geef aan waar je progressive enhancement gebruikt en hoe het de ervaring dus verrijkt.
 
 # Linters onderzoek
-van eslint.org
-Linters like JSLint or JSHint can detect potential bugs, as well as code that is difficult to maintain. Since linters are automated tools running them doesn't require manual work once they've been set up.
 
-van performance.com
-Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). A lint tool is a basic static code analyzer.
+## Wat is een linter
+Een linter is een klein programmatje dat code kan analyseren. En dan voornamelijk JavaScript of programmeer talen (dus geen html & css). Bij het analyseren kan hij syntax fouten, bugs of fouten in de code conventiesweergeven zodat ze makkelijker te vinden en op te lossen zijn voor developers. Er zijn veel verschillende linters beschikbaar om je code mee te controleren. 
+### De drie meest gebruikte linters
 
-van cran.r-project.org
-Lastly build a Lint object which describes the issue. See ?Lint for a description of the arguments.
-Voorbeeld
+*** 
+
+* JSLint
+* JSHint
+* ESLint
+
+***
+
+Bron: https://gomakethings.com/javascript-linters/: 
+Voor het linten gebruik ik nu eslint.
+
+## ESLint
+ESLint is één van de meest gebruikte linters die er zijn en is dan ook al ingebouwd in de meeste code editors. Maar je kunt hem ook installeren met npm. Daarvoor moet je de volgende commando's in je command prompt uitvoeren.
+`npm install eslint`
+`eslint --init`
+ESLint komt dan automatisch in je package.json te staan. Als je ESLint installeerd kun je kiezen uit code conventies van verschillende grote bedrijven zoals Google en AirBnB. Maar als je niet alle instellingen wilt houden moet je 'rules' toevoegen of aanpassen in het .eslintrc.json bestand dan ook automatisch word gegenereerd als je ESLint installeerd.
+Bron: https://eslint.org/
+
 ```js
-#' @describeIn linters checks that '<-' is always used for assignment
-#' @export
-assignment_linter <- function(source_file) {
-  lapply(ids_with_token(source_file, "EQ_ASSIGN"),
-    function(id) {
-      parsed <- source_file$parsed_content[id, ]
-      Lint(
-        filename = source_file$filename,
-        line_number = parsed$line1,
-        column_number = parsed$col1,
-        type = "style",
-        message = "Use <-, not =, for assignment.",
-        line = source_file$lines[parsed$line1],
-        linter = "assignment_linter"
-        )
-    })
+{
+    "extend": "airbnb-base",
+    "plugins": [
+        "import"
+    ],
+    "rules":{
+        "no-unused-vars": 0,
+        "prefer-const": "error",
+        "no-var": 1,
+        "quotes": ["error", "single"],
+        "semi": [2, "always"],
+        
+    }
 }
 ```
