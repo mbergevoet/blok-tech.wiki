@@ -40,8 +40,7 @@ Bron: https://eslint.org/
         "prefer-const": "error",
         "no-var": 1,
         "quotes": ["error", "single"],
-        "semi": [2, "always"],
-        
+        "semi": [2, "always"]
     }
 }
 ```
