@@ -37,6 +37,10 @@
 
 * **Happn**: Hier kun je machten met mensen waarmee je ooit je pad hebt gekruist. De app registreert als mensen bij elkaar in de buurt zijn geweest en geeft je dan een optie om die persoon te accepteren of af te wijzen. Vervolgens kun je een gesprek met die persoon aangaan.
 
+<img src="https://i.imgur.com/upuWbCk.png" alt="drawing" width="200"/>
+
+Bij Happn komt er een lijst met mensen waarmee je het pad bent gekruist. Per profiel staat er naam en leeftijd en opleiding/beroep. Er staat ook bijhoe lang geleden je paden bent gekruist. Vanuit de lijst kun je liken.
+
 ***
 
 * **Lexa**: Is ook een dating website voor serieuze relaties. Je kunt hier onder andere ook swipen op matches maar ook een gedetailleerde zoekfunctie om passende profielen te vinden. Lexa bied ook singels avonden/borrels aan om je kans op succes te vergroten. Vervolgens kun je dan berichten naar elkaar sturen om elkaar zo beter te leren kennen.
@@ -49,9 +53,19 @@
 
 * **Pepper**: Is geen conventionele dating website. Bij Pepper gaat het vooral om foto's van de mensen die er lid van zijn. Als profiel maak je een foto collage van dingen die je leuk vind en dat moet een goed beeld geven van jou als persoon. "Een afbeelding zegt meer dan 100 woorden". Ook schrijf je nog een kleine bio bij je profiel. Volgens pepper zijn andere dating services niet diepgaand genoeg en dat is juist wat ze hier wel willen creëren.
 
+<img src="https://i.imgur.com/QduXDsg.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/QU02oGy.jpg" alt="drawing" width="730"/>
+<br>
+Net als bij happen verschijnt er een lijst met potentiële matches. Als je dan op een profiel klikt komt de collage tevoorschijn met de dingen die diegene leuk vind. Zo krijg je een goede indruk van diegene.
+
 ***
 
 * **Zoosk**: Is een toegankelijke dating app/website. Je maakt een profiel en door het slimme algoritme dat er achter zit stelt de app automatisch mensen voor die goed bij je passen. Dit is het belangrijkste "verkooppunt" van Zoosk, je acties brengen meer te weeg dan woorden.  
+
+<img src="https://i.imgur.com/CHvzCB4.png" alt="drawing" width="700"/>
+<img src="https://i.imgur.com/lP6BCK9.jpg" alt="drawing" width="700"/>
+<br>
+Op de bovenste afbeelding is te zien hoe je interesses er komen uit te zien als je ze invult. Op basis van deze gegevens zoekt het slimme algoritme passende profielen. Op de onderste afbeelding is de interface te zien. Het is wederom een lijst met profielen met een foto, naam en leeftijd. De interface heeft wat weg van Facebook.
 
 ***
 
