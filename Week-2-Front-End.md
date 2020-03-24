@@ -46,5 +46,5 @@ Profiel informatie word in een object of array opgeslagen die vervolgens in de d
 
 # Wireframe & Wireflow
 
-<img "https://i.imgur.com/wFqitY6.jpg" width="300"/>
-<img "https://i.imgur.com/q5NxSOh.jpg" width="300"/>
+<img src="https://i.imgur.com/wFqitY6.jpg" width="300"/>
+<img src="https://i.imgur.com/q5NxSOh.jpg" width="300"/>
