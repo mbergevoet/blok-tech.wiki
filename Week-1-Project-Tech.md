@@ -58,7 +58,8 @@ Bij Happn komt er een lijst met mensen waarmee je het pad bent gekruist. Per pro
 
 * **Pepper**: Is geen conventionele dating website. Bij Pepper gaat het vooral om foto's van de mensen die er lid van zijn. Als profiel maak je een foto collage van dingen die je leuk vind en dat moet een goed beeld geven van jou als persoon. "Een afbeelding zegt meer dan 100 woorden". Ook schrijf je nog een kleine bio bij je profiel. Volgens pepper zijn andere dating services niet diepgaand genoeg en dat is juist wat ze hier wel willen creëren.
 
-<img src="https://i.imgur.com/QduXDsg.png" alt="drawing" width="200"/><img src="https://i.imgur.com/QU02oGy.jpg" alt="drawing" width="700"/>
+<img src="https://i.imgur.com/QduXDsg.png" alt="drawing" width="200"/>
+<img src="https://i.imgur.com/QU02oGy.jpg" alt="drawing" width="500"/>
 <br>
 Net als bij happen verschijnt er een lijst met potentiële matches. Als je dan op een profiel klikt komt de collage tevoorschijn met de dingen die diegene leuk vind. Zo krijg je een goede indruk van diegene.
 
