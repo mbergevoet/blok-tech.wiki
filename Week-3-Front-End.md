@@ -15,7 +15,7 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 ## HTML
 1. **Goede indentatie**
 1. **Juist geneste tags**
-1. **Zinnige namen voor classes/id's met camelCase**
+1. **Zinnige namen voor classes/id's met camelCase** nummerTwee of verzendKnop
 van smashingmagazine.com
 ## CSS
 1. **Gebruik shorthand** bijvoorbeeld margin: 1rem 2rem; i.p.v. margin-right: 0.5rem; margin-bottom: 1rem;
