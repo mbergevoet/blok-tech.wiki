@@ -29,6 +29,7 @@ Employee.prototype.greet = function() {
 };
 ```
 Bron: https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
+<br>
 Bron: https://www.youtube.com/watch?v=hS_WqkyUah8&t=618s
 
 # Hoisting
