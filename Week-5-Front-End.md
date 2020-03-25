@@ -45,6 +45,7 @@ mijnNaam = 'Piet';
 In het bovenstaande voorbeeld wordt `mijnNaam` gehoist naar de functie `groet` en vervolgens in de `console.log` terwijl hij pas een waarde krijgt nadat de function `groet();` is aangeroepen.
 <br>
 Bron: https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
+<br>
 Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 # Closures
