@@ -28,6 +28,7 @@ Employee.prototype.greet = function() {
   }
 };
 ```
+<br>
 Bron: https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
 <br>
 Bron: https://www.youtube.com/watch?v=hS_WqkyUah8&t=618s
@@ -60,7 +61,8 @@ function buiten() {
    return binnen;
 }
 ```
-In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen.  
+In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen. 
+<br>
 Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 <br>
 Bron: https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
