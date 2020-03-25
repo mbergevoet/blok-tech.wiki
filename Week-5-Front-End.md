@@ -41,11 +41,24 @@ var mijnNaam;
 groet();
 mijnNaam = 'Piet';
 ```
-In het bovenstaande voorbeeld word `mijnNaam` gehoist naar de functie `groet` en vervolgens in de `console.log` terwijl hij pas in de laatste regel een waarde krijgt toegekent.
+In het bovenstaande voorbeeld wordt `mijnNaam` gehoist naar de functie `groet` en vervolgens in de `console.log` terwijl hij pas een waarde krijgt nadat de function `groet();` is aangeroepen.
 <br>
 Bron: https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
 Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 # Closures
-"Een closure is de combinatie van een functie gebundeld (ingesloten) met verwijzingen naar de omringende omgeving(de lexicale omgeving). Met andere woorden, een closure geeft je vanuit een innerlijke functie toegang tot het bereik van een buitenste functie. In JavaScript worden closures gemaakt telkens wanneer een functie wordt gemaakt, op het exacte moment dat de functie wordt gemaakt."
+Een closure is een function binnen een grotere function die gebruik maakt van variabelen/objecten/functions  die grotere function. De binneste function heeft dus toegang tot te function scope van de buitenste funtion. 
+```js
+function buiten() {
+   const b = 10;
+   function binnen() {
+         const a = 20; 
+         console.log(a+b);
+    }
+   return binnen;
+}
+```
+In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen.  
 Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+<br>
+Bron: https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
