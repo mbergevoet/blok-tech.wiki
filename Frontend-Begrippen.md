@@ -82,3 +82,7 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 1. **Zinnige namen gebruiken voor variabelen en functies**
 1. **Laat functies één ding doen** zodat je ze kan hergebruiken
 1. **Gebruik const voor variabelen die niet veranderen** es6 notatie
+
+#Filter 
+#Map 
+#Reduce
