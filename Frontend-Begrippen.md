@@ -57,8 +57,8 @@ Dit zijn mijn eerste ideeën van hoe mijn interface en app er uit moet komen te 
 
 # Progressive disclosure 
 Het voorkomen van een overvloed aan content en opties aan gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt bijvoorbeeld kan het zijn dat er dan meer opties te voorschijn komen (nog meer checkboxes of tekst velden). Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar het over gaat. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica achter. Door middel van progressive disclosure wordt de gebruiker in kleine stapjes door een proces geleid door steeds kleine beetjes content/informatie voor geschoteld te blijven. Hier onder een paar voorbeelden.
-<img src="https://i.imgur.com/h9noEOp.png" width="400"/>
-<img src="https://i.imgur.com/9sCQg9V.png" width="400"/>
+<img src="https://i.imgur.com/h9noEOp.png" width="700"/>
+<img src="https://i.imgur.com/9sCQg9V.png" width="700"/>
 
 # Progressive enhancement 
 Het bevorderen van de gebruikservaring met behulp van css en js. De app moet namelijk ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML.
