@@ -67,27 +67,9 @@ Het bevorderen van de gebruikservaring met behulp van css en js. De app moet nam
 Ik gebruik progressive disclosure in mijn zoek functie en in mijn filter functie op de resultaten pagina.
 Ik gebruik progressive enchancement op punten waar transities of partial states nodig zijn.
 
-# Code principes
-## HTML
-1. **Goede indentatie**
-1. **Juist geneste tags**
-1. **Zinnige namen voor classes/id's met camelCase** nummerTwee of verzendKnop.
-
-<br> van smashingmagazine.com
-## CSS
-1. **Gebruik shorthand** bijvoorbeeld `margin: 1rem 2rem;` i.p.v. `margin-right: 0.5rem;` `margin-bottom: 1rem;`
-1. **DRY** dont repeat yourself
-1. **Niet te veel "Overriding chains" gebruiken** dus niet opnieuw properties toekennen hoe gedetaileerder je styling wordt.
-
-<br> van smashingmagazine.com & dev.to
-## JS
-1. **Zinnige namen gebruiken voor variabelen en functies**
-1. **Laat functies één ding doen** zodat je ze kan hergebruiken
-1. **Gebruik const voor variabelen die niet veranderen** es6 notatie
-
-#Filter 
-#Map 
-#Reduce
+# Filter 
+# Map 
+# Reduce
 
 # Scope
 Scope betekend de toegang die een functie tot bepaalde delen van de code. Er zijn twee soorten scope, Global Scope en Function scope. Dit wil zeggen dat een function of variabele bij Global scope toegang heeft tot alle andere functions of variabelen die niet tussen 'curly brackets' staan. Function scope wil zeggen dat de variabelen of functions binnen een funtion (dus binnen de 'curly brackets') alleen toegang hebben tot wat er in de overkoepelende function staat. 
