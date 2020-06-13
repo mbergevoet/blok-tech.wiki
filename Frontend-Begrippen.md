@@ -87,6 +87,9 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 #Map 
 #Reduce
 
+#Scope
+Scope betekend de toegang die een functie tot bepaalde delen van de code. Er zijn twee soorten scope, Global Scope en Function scope. Dit wil zeggen dat een function of variabele bij Global scope toegang heeft tot alle andere functions of variabelen die niet tussen 'curly brackets' staan. Function scope  
+
 # Prototypes
 Een prototype in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een constructor object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die gebruikt kan worden door alle objecten met de zelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren maar kunnen ze worden gehaald uit het prototype.
 
@@ -155,3 +158,14 @@ In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b`
 Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 <br>
 Bron: https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
+
+### Verbeter punten voor Herkansing
+* Documenteer alles in een wiki page van front end
+* Beschrijf alles concepten
+* Hoisting duidelijkere taal en duidelijker met het voorbeeld
+* Scope uitleg mist
+* APA STIJL VOOR DE BRONNEN!
+* Voorbeeld van progessivee enhancement
+* Spellingsfouten eruit halen
+<br>
+Herkansing einde blok vier
