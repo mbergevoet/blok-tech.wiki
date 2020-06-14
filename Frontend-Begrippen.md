@@ -172,10 +172,9 @@ Herkansing einde blok vier
 ***
 
 # Bronnen: 
-</br>
 ### Filter
 ### Map
-## Reduce
+### Reduce
 ### Afbeeldingen Progressive disclosure
 * PatternFly. (n.d.). Progressive Disclosure Examples [afbeelding]. Retrieved from https://www.patternfly.org/v3/pattern-library/forms-and-controls/progressive-disclosure/index.html
 ### Scope
