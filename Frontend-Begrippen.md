@@ -75,30 +75,30 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 # Scope
 Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen 'Globale variabelen' en 'Locale variabelen'. 'Globale variabelen' worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
 ```js
-//global scoped variable
-var geboorteJaar = 1998;
-
-function berekenLeeftijd(){
-   var leeftijd = 2020 - geboorteJaar;
-}
+1 //global scoped variable
+2 var geboorteJaar = 1998;
+3 
+4 function berekenLeeftijd(){
+5    var leeftijd = 2020 - geboorteJaar;
+6 }
 ```
 Omdat de variabele  `geboorteJaar` een var is en niet binnen een andere function staat kan de `function berekenLeeftijd` de variabele `geboorteJaar` gebruiken. Andere functions kunnen de variabelen `geboorteJaar` ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
 </br>
 Binnen 'Local variabelen' zijn er weer twee soorten scope, Function scope en Block scope. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
 ```js
-function berekenLeeftijd(){
-   var geboorteJaar = 1998;
-   var leeftijd = 2020 - geboorteJaar;
-}
+1 function berekenLeeftijd(){
+2    var geboorteJaar = 1998;
+3    var leeftijd = 2020 - geboorteJaar;
+4 }
 ```
 Omdat `var geboorteJaar` nu binnen de `function berekenLeeftijd` staat kunnen andere functions `geboorteJaar` niet gebruiken. Hier onder een voorbeeld van Block scope. 
 ```js
-function berekenHondenJaren(){
-   var leeftijd = 20;
-      if (leeftijd > 12){
-         let hondenJaren = leeftijd * 7;
-      }
-}
+1 function berekenHondenJaren(){
+2    var leeftijd = 20;
+3       if (leeftijd > 12){
+4          let hondenJaren = leeftijd * 7;
+5      }
+6 }
 ```
 var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. `let hondenJaren` is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
  
@@ -135,27 +135,29 @@ Employee.prototype.greet = function() {
 # Hoisting
 Functions en variabelen kunnen gehoist (omhoog gehesen) worden naar de bovenkant van de scope waarin de function of variabele zich in bevind. Dit wordt veroorzaakt door de manier waarop Javascript code interpreteert. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
 ```js
-function groet() {
-console.log('Hallo ' + mijnNaam);
-};
-groet();
-var mijnNaam = 'Piet';
+1 groet();
+2
+3 function groet() {
+4 console.log("Hallo Piet");
+5 };
 ```
-In het bovenstaande voorbeeld wordt `mijnNaam` gehoist naar de functie `groet` en vervolgens in de `console.log` terwijl hij pas een waarde krijgt nadat de function `groet();` is aangeroepen.
+In het bovenstaande voorbeeld wordt `function groet()` gehoist naar de eerste regel omdat hij daar al wordt aangeroepen door `groet();`. Javascript weet dus door de aanroep in regel 1 wat er staat in regel 4 door de hoist. 
 
 # Closures
-Een closure is een function binnen een grotere function die gebruik maakt van variabelen/objecten/functions  die grotere function. De binneste function heeft dus toegang tot te function scope van de buitenste funtion. 
+Een closure is een function binnen een grotere function die gebruik maakt van variabelen/objecten/functions van die grotere function. De binnenste function heeft dus toegang tot te function scope van de grotere function. 
 ```js
-function buiten() {
-   const b = 10;
-   function binnen() {
-         const a = 20; 
-         console.log(a+b);
-    }
-   return binnen;
-}
+1  function buiten() {
+2     const b = 10;
+3     function binnen() {
+4           const a = 20; 
+5           console.log(a+b);
+6      }
+7     return binnen;
+8  }
+9 
+10 buiten(); 
 ```
-In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen. 
+In het bovenstaande voorbeeld kun je zien dat `function binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen. Het antwoord wat uit `buiten();` zal dan ook 30 zijn.
 
 ### Verbeter punten voor Herkansing
 * Documenteer alles in een wiki page van front end
@@ -163,7 +165,7 @@ In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b`
 * Hoisting duidelijkere taal en duidelijker met het voorbeeld
 * Scope uitleg mist
 * APA STIJL VOOR DE BRONNEN!
-* Voorbeeld van progessivee enhancement
+* Voorbeeld van progessive enhancement
 * Spellingsfouten eruit halen
 <br>
 Herkansing einde blok vier
