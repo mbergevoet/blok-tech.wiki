@@ -162,19 +162,6 @@ Een **closure** is een function binnen een grotere function die gebruik maakt va
 ```
 In het bovenstaande voorbeeld kun je zien dat `function binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen. Het antwoord wat uit `buiten();` zal dan ook 30 zijn.
 
-### Verbeter punten voor Herkansing
-* Documenteer alles in een wiki page van front end
-* Beschrijf alles concepten
-* Hoisting duidelijkere taal en duidelijker met het voorbeeld
-* Scope uitleg mist
-* APA STIJL VOOR DE BRONNEN!
-* Voorbeeld van progessive enhancement
-* Spellingsfouten eruit halen
-<br>
-Herkansing einde blok vier
-
-***
-
 # Bronnen: 
 ### Map, Reduce, Filter
 * Talbot, E. (2019, September 4). Simplify your JavaScript – Use .map(), .reduce(), and .filter(). Retrieved 8 June 2020, from https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d
@@ -192,3 +179,17 @@ Herkansing einde blok vier
 ### Closures
 * Closures. (2020, May 31). Retrieved 2 June 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 * Ram, P. (2019, August 29). A simple guide to help you understand closures in JavaScript. Retrieved 2 May 2020, from https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
+
+
+***
+
+### Verbeter punten voor Herkansing
+* Documenteer alles in een wiki page van front end
+* Beschrijf alles concepten
+* Hoisting duidelijkere taal en duidelijker met het voorbeeld
+* Scope uitleg mist
+* APA STIJL VOOR DE BRONNEN!
+* Voorbeeld van progessive enhancement
+* Spellingsfouten eruit halen
+<br>
+Herkansing einde blok vier
