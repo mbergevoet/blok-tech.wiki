@@ -73,19 +73,26 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 # Reduce
 
 # Scope
-Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Er zijn drie soorten scope, Global scope, Function scope en Block scope. Global scope wil zeggen dat alle functions toegang hebben tot een global scoped variabele. Hier onder een voorbeeld.
+Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen 'Globale variabelen' en 'Locale variabelen'. 'Globale variabelen' worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
 ```js
 //global scoped variable
-var geboorteJaar = 1998
+var geboorteJaar = 1998;
 
 function berekenLeeftijd(){
-   leeftijd = 2020 - geboorteJaar;
+   var leeftijd = 2020 - geboorteJaar;
 }
 ```
-Omdat de variabele 'geboorteJaar' een var is en niet binnen een andere function staat kan de funtion 'berekenLeeftijd' de variabele 'geboorteJaar' gebruiken.
+Omdat de variabele 'geboorteJaar' een var is en niet binnen een andere function staat kan de function 'berekenLeeftijd' de variabele 'geboorteJaar' gebruiken. Andere functions kunnen de variabelen 'geboorteJaar' ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
 </br>
-Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. een var in js is function scoped. Dan is er nog Block scope, dit betekent dat een variabele alleen toegang heeft tot wat er tussen 
+Binnen 'Local variabelen' zijn er weer twee soorten scope, Function scope en Block scope. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat.
 ```js
+function berekenLeeftijd(){
+   var geboorteJaar = 1998;
+   var leeftijd = 2020 - geboorteJaar;
+}
+```
+```js
+
 ```
 
 # Prototypes
@@ -118,13 +125,8 @@ Employee.prototype.greet = function() {
   }
 };
 ```
-<br>
-Bron: https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
-<br>
-Bron: https://www.youtube.com/watch?v=hS_WqkyUah8&t=618s
-
 # Hoisting
-Functies en variabelen kunnen gehoist (omhoog gehezen) worden door de manier waarop Javascript code interpreteert. Als hoisting plaatst vind word een declaratie naar het begin van de scope verplaatst. Dit gebeurt meestal als een variabelen of een functie eerder wordt aangeroepen voordat de declaratie plaats heeft gevonden. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
+Functies en variabelen kunnen gehoist (omhoog gehesen) worden door de manier waarop Javascript code interpreteerd. Als hoisting plaatst vind word een declaratie naar het begin van de scope verplaatst. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
 ```js
 function groet() {
 console.log('Hallo ' + mijnNaam);
@@ -134,10 +136,6 @@ groet();
 mijnNaam = 'Piet';
 ```
 In het bovenstaande voorbeeld wordt `mijnNaam` gehoist naar de functie `groet` en vervolgens in de `console.log` terwijl hij pas een waarde krijgt nadat de function `groet();` is aangeroepen.
-<br>
-Bron: https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
-<br>
-Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 # Closures
 Een closure is een function binnen een grotere function die gebruik maakt van variabelen/objecten/functions  die grotere function. De binneste function heeft dus toegang tot te function scope van de buitenste funtion. 
@@ -152,10 +150,6 @@ function buiten() {
 }
 ```
 In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b` gebruikt uit de function `buiten()` om `const a` mee op te tellen. 
-<br>
-Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
-<br>
-Bron: https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
 
 ### Verbeter punten voor Herkansing
 * Documenteer alles in een wiki page van front end
@@ -167,3 +161,16 @@ Bron: https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa0
 * Spellingsfouten eruit halen
 <br>
 Herkansing einde blok vier
+
+Bronnen: </br>
+### Scope
+* Cardillo, J. (2018, June 21). The Difference Between Function and Block Scope in JavaScript. Retrieved 25 May 2020, from https://medium.com/@josephcardillo/the-difference-between-function-and-block-scope-in-javascript-4296b2322abe
+### Protoypes
+* Object.prototype. (2019, March 23). Retrieved 25 May 2020, from https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
+* The Coding Train. (2017, February 22). 9.19: Prototypes in Javascript - p5.js Tutorial [Video file]. In YouTube. Retrieved 25 May 2020, from https://www.youtube.com/watch?v=hS_WqkyUah8&t=618s
+### Hoisting
+* Sandhu, S. (2020, June 5). What is Hoisting in JavaScript? - JavaScript In Plain English. Retrieved 25 May 2020, from https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
+* Hoisting. (2019, March 23). Retrieved 25 May 2020, from https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+### Closures
+* Closures. (2020, May 31). Retrieved 2 June 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+* Ram, P. (2019, August 29). A simple guide to help you understand closures in JavaScript. Retrieved 2 May 2020, from https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
