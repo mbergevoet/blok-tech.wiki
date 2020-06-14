@@ -82,7 +82,7 @@ function berekenLeeftijd(){
    var leeftijd = 2020 - geboorteJaar;
 }
 ```
-Omdat de variabele 'geboorteJaar' een var is en niet binnen een andere function staat kan de function 'berekenLeeftijd' de variabele 'geboorteJaar' gebruiken. Andere functions kunnen de variabelen 'geboorteJaar' ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
+Omdat de variabele  `geboorteJaar` een var is en niet binnen een andere function staat kan de `function berekenLeeftijd` de variabele `geboorteJaar` gebruiken. Andere functions kunnen de variabelen `geboorteJaar` ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
 </br>
 Binnen 'Local variabelen' zijn er weer twee soorten scope, Function scope en Block scope. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
 ```js
@@ -91,7 +91,7 @@ function berekenLeeftijd(){
    var leeftijd = 2020 - geboorteJaar;
 }
 ```
-Omdat 'geboorteJaar' nu binnen de function 'berekenLeeftijd' staat kunnen andere functions 'geboorteJaar' niet gebruiken. Hier onder een voorbeeld van Block scope. 
+Omdat `var geboorteJaar` nu binnen de `function berekenLeeftijd` staat kunnen andere functions `geboorteJaar` niet gebruiken. Hier onder een voorbeeld van Block scope. 
 ```js
 function berekenHondenJaren(){
    var leeftijd = 20;
@@ -100,12 +100,12 @@ function berekenHondenJaren(){
       }
 }
 ```
-var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. let 'hondenJaren' is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
+var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. `let hondenJaren` is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
  
 # Prototypes
-Een prototype in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een constructor object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die gebruikt kan worden door alle objecten met de zelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren maar kunnen ze worden gehaald uit het prototype.
+Een prototype in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een constructor object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar het kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die kan worden gebruikt door alle objecten met dezelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren en kunnen ze worden gehaald uit het prototype.
 
-Voorbeeld van mdn
+Voorbeeld van MDN
 ```js
 var Person = function() {
   this.canTalk = true;
@@ -133,14 +133,13 @@ Employee.prototype.greet = function() {
 };
 ```
 # Hoisting
-Functies en variabelen kunnen gehoist (omhoog gehesen) worden door de manier waarop Javascript code interpreteerd. Als hoisting plaatst vind word een declaratie naar het begin van de scope verplaatst. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
+Functions en variabelen kunnen gehoist (omhoog gehesen) worden naar de bovenkant van de scope waarin de function of variabele zich in bevind. Dit wordt veroorzaakt door de manier waarop Javascript code interpreteert. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
 ```js
 function groet() {
 console.log('Hallo ' + mijnNaam);
 };
-var mijnNaam;
 groet();
-mijnNaam = 'Piet';
+var mijnNaam = 'Piet';
 ```
 In het bovenstaande voorbeeld wordt `mijnNaam` gehoist naar de functie `groet` en vervolgens in de `console.log` terwijl hij pas een waarde krijgt nadat de function `groet();` is aangeroepen.
 
