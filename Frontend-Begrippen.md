@@ -84,17 +84,24 @@ function berekenLeeftijd(){
 ```
 Omdat de variabele 'geboorteJaar' een var is en niet binnen een andere function staat kan de function 'berekenLeeftijd' de variabele 'geboorteJaar' gebruiken. Andere functions kunnen de variabelen 'geboorteJaar' ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
 </br>
-Binnen 'Local variabelen' zijn er weer twee soorten scope, Function scope en Block scope. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat.
+Binnen 'Local variabelen' zijn er weer twee soorten scope, Function scope en Block scope. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
 ```js
 function berekenLeeftijd(){
    var geboorteJaar = 1998;
    var leeftijd = 2020 - geboorteJaar;
 }
 ```
+Omdat 'geboorteJaar' nu binnen de function 'berekenLeeftijd' staat kunnen andere functions 'geboorteJaar' niet gebruiken. Hier onder een voorbeeld van Block scope. 
 ```js
-
+function berekenHondenJaren(){
+   var leeftijd = 20;
+      if (leeftijd > 12){
+         let hondenJaren = leeftijd * 7;
+      }
+}
 ```
-
+var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. let 'hondenJaren' is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
+ 
 # Prototypes
 Een prototype in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een constructor object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die gebruikt kan worden door alle objecten met de zelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren maar kunnen ze worden gehaald uit het prototype.
 
@@ -162,7 +169,15 @@ In het bovenstaande voorbeeld kun je zien dat de funtion `binnen()` de `const b`
 <br>
 Herkansing einde blok vier
 
-Bronnen: </br>
+***
+
+# Bronnen: 
+</br>
+### Filter
+### Map
+## Reduce
+### Afbeeldingen Progressive disclosure
+* PatternFly. (n.d.). Progressive Disclosure Examples [afbeelding]. Retrieved from https://www.patternfly.org/v3/pattern-library/forms-and-controls/progressive-disclosure/index.html
 ### Scope
 * Cardillo, J. (2018, June 21). The Difference Between Function and Block Scope in JavaScript. Retrieved 25 May 2020, from https://medium.com/@josephcardillo/the-difference-between-function-and-block-scope-in-javascript-4296b2322abe
 ### Protoypes
