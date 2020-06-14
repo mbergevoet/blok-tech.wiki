@@ -68,12 +68,15 @@ De app moet ook nog kunnen werken op een kindle e-reader bij wijze van spreken w
 Ik gebruik progressive disclosure in mijn zoek functie en in mijn filter functie op de resultaten pagina.
 Ik gebruik progressive enchancement op punten waar transities of partial states nodig zijn.
 
-# Filter 
-# Map 
+# Map
+De `.map()` function kun je gebruiken voor het maken van een nieuwe array op basis van een bestaand array. In de `.map()` function kun je zelf een function schrijven die wordt toegepast op de _objects_ in het array. 
 # Reduce
+De `.reduce()` function kun je gebruiken als je alleen geïnteresseerd bent in één waarde van een _object_ in een array. In de `.reduce()` function kun je zelf een function schrijven die wordt toegepast op de _objects_ in het array die het dan reduceert tot één waarde. Dit kan handig zijn als je bijvoorbeeld alleen de naam wilt weten van een persoon _object_.
+# Filter
+met de `.filter()` function kun je gebruiken als je waarden wilt vergelijken met een bepaalde voorwaarden. In de `.filter()` function schrijf je een statement die word vergeleken met alle waardes. Als het statement `true` is wordt er een array gemaakt van die waarden.
 
 # Scope
-Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen 'Globale variabelen' en 'Locale variabelen'. 'Globale variabelen' worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
+Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen **Globale variabelen** en **Locale variabelen**. Globale variabelen worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
 ```js
 1 //global scoped variable
 2 var geboorteJaar = 1998;
@@ -84,7 +87,7 @@ Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde
 ```
 Omdat de variabele  `geboorteJaar` een var is en niet binnen een andere function staat kan de `function berekenLeeftijd` de variabele `geboorteJaar` gebruiken. Andere functions kunnen de variabelen `geboorteJaar` ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
 </br>
-Binnen 'Local variabelen' zijn er weer twee soorten scope, Function scope en Block scope. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
+Binnen Local variabelen zijn er weer twee soorten scope, **Function scope** en **Block scope**. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
 ```js
 1 function berekenLeeftijd(){
 2    var geboorteJaar = 1998;
@@ -103,7 +106,7 @@ Omdat `var geboorteJaar` nu binnen de `function berekenLeeftijd` staat kunnen an
 var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. `let hondenJaren` is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
  
 # Prototypes
-Een prototype in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een constructor object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar het kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die kan worden gebruikt door alle objecten met dezelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren en kunnen ze worden gehaald uit het prototype.
+Een **prototype** in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een **constructor** object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar het kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die kan worden gebruikt door alle objecten met dezelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren en kunnen ze worden gehaald uit het prototype.
 
 Voorbeeld van MDN
 ```js
@@ -133,7 +136,7 @@ Employee.prototype.greet = function() {
 };
 ```
 # Hoisting
-Functions en variabelen kunnen gehoist (omhoog gehesen) worden naar de bovenkant van de scope waarin de function of variabele zich in bevind. Dit wordt veroorzaakt door de manier waarop Javascript code interpreteert. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
+Functions en variabelen kunnen **gehoist** (omhoog gehesen) worden naar de bovenkant van de scope waarin de function of variabele zich in bevind. Dit wordt veroorzaakt door de manier waarop Javascript code interpreteert. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
 ```js
 1 groet();
 2
@@ -144,7 +147,7 @@ Functions en variabelen kunnen gehoist (omhoog gehesen) worden naar de bovenkant
 In het bovenstaande voorbeeld wordt `function groet()` gehoist naar de eerste regel omdat hij daar al wordt aangeroepen door `groet();`. Javascript weet dus door de aanroep in regel 1 wat er staat in regel 4 door de hoist. 
 
 # Closures
-Een closure is een function binnen een grotere function die gebruik maakt van variabelen/objecten/functions van die grotere function. De binnenste function heeft dus toegang tot te function scope van de grotere function. 
+Een **closure** is een function binnen een grotere function die gebruik maakt van variabelen/objecten/functions van die grotere function. De binnenste function heeft dus toegang tot te function scope van de grotere function. 
 ```js
 1  function buiten() {
 2     const b = 10;
@@ -173,9 +176,9 @@ Herkansing einde blok vier
 ***
 
 # Bronnen: 
-### Filter
-### Map
-### Reduce
+### Map, Reduce, Filter
+* Talbot, E. (2019, September 4). Simplify your JavaScript – Use .map(), .reduce(), and .filter(). Retrieved 8 June 2020, from https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d
+* Carnes, B. (2020, February 23). JavaScript Map, Reduce, and Filter - JS Array Functions Explained with Code Examples. Retrieved 8 June 2020, from https://www.freecodecamp.org/news/javascript-map-reduce-and-filter-explained-with-examples/
 ### Afbeeldingen Progressive disclosure
 * PatternFly. (n.d.). Progressive Disclosure Examples [afbeelding]. Retrieved from https://www.patternfly.org/v3/pattern-library/forms-and-controls/progressive-disclosure/index.html
 ### Scope
