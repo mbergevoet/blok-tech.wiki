@@ -56,12 +56,13 @@ Dit zijn mijn eerste ideeën van hoe mijn interface en app er uit moet komen te 
 * Een pagina waarin je progressive enhancement binnen je feature uitlegt
 
 # Progressive disclosure 
-Het voorkomen van een overvloed aan content en opties aan gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt bijvoorbeeld kan het zijn dat er dan meer opties te voorschijn komen (nog meer checkboxes of tekst velden). Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar het over gaat. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica achter. Door middel van progressive disclosure wordt de gebruiker in kleine stapjes door een proces geleid door steeds kleine beetjes content/informatie voor geschoteld te blijven. Hier onder een paar voorbeelden.
+Progressive disclosure is het voorkomen van een overvloed aan content en opties voor gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt  komen er meer opties opties te voorschijn, dat zijn dan meer checkboxes of tekst velden. Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar de extra opties overgaan of op aansluiten. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica meer in. Gebruikers kunnen ook afgeschrikt worden door een hoop invoervelden of checkboxes en formulier niet invullen. Met behulp van progressive disclosure wordt de gebruiker in kleine stapjes door een proces heen geleid met steeds kleine beetjes content/informatie die zichtbaar worden. Hier onder een paar voorbeelden. Je kunt zien dat als er een checkbox of radio button wordt aangeklikt, er meer velden tevoorschijn komen
 <img src="https://i.imgur.com/h9noEOp.png" width="700"/>
 <img src="https://i.imgur.com/9sCQg9V.png" width="700"/>
 
 # Progressive enhancement 
-Het bevorderen van de gebruikservaring met behulp van css en js. De app moet namelijk ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML.
+Progressive enchancement is het bevorderen van de gebruikservaring met behulp van css en js. Met css word er styling toegevoegd die de indeling van een webapp logischer of rustiger maakt. Met js wordt er gedrag toegevoegd wat bepaalde processen duidelijker kan maken voor gebruikers. </br>
+De app moet ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML. Dus alles wat wordt toegevoegd word aan de app dat geen HTML is, is progressive enhancement.
 
 # Toepassing
 Ik gebruik progressive disclosure in mijn zoek functie en in mijn filter functie op de resultaten pagina.
@@ -72,7 +73,20 @@ Ik gebruik progressive enchancement op punten waar transities of partial states 
 # Reduce
 
 # Scope
-Scope betekend de toegang die een functie tot bepaalde delen van de code. Er zijn twee soorten scope, Global Scope en Function scope. Dit wil zeggen dat een function of variabele bij Global scope toegang heeft tot alle andere functions of variabelen die niet tussen 'curly brackets' staan. Function scope wil zeggen dat de variabelen of functions binnen een funtion (dus binnen de 'curly brackets') alleen toegang hebben tot wat er in de overkoepelende function staat. 
+Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Er zijn drie soorten scope, Global scope, Function scope en Block scope. Global scope wil zeggen dat alle functions toegang hebben tot een global scoped variabele. Hier onder een voorbeeld.
+```js
+//global scoped variable
+var geboorteJaar = 1998
+
+function berekenLeeftijd(){
+   leeftijd = 2020 - geboorteJaar;
+}
+```
+Omdat de variabele 'geboorteJaar' een var is en niet binnen een andere function staat kan de funtion 'berekenLeeftijd' de variabele 'geboorteJaar' gebruiken.
+</br>
+Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. een var in js is function scoped. Dan is er nog Block scope, dit betekent dat een variabele alleen toegang heeft tot wat er tussen 
+```js
+```
 
 # Prototypes
 Een prototype in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een constructor object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die gebruikt kan worden door alle objecten met de zelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren maar kunnen ze worden gehaald uit het prototype.
