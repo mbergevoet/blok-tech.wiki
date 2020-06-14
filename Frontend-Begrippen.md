@@ -78,7 +78,7 @@ met de `.filter()` function kun je gebruiken als je waarden wilt vergelijken met
 # Scope
 Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen **Globale variabelen** en **Locale variabelen**. Globale variabelen worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
 ```js
-1 //global scoped variable
+1 //global scoped variabele
 2 var geboorteJaar = 1998;
 3 
 4 function berekenLeeftijd(){
