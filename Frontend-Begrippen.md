@@ -47,8 +47,8 @@ Profiel informatie word in een object of array opgeslagen die vervolgens in de d
 
 # Wireframe & Wireflow
 
-<img src="https://i.imgur.com/wFqitY6.jpg" width="300"/>
-<img src="https://i.imgur.com/q5NxSOh.jpg" width="300"/>
+<img src="https://i.imgur.com/wFqitY6.jpg" height="300"/>
+<img src="https://i.imgur.com/q5NxSOh.jpg" height="300"/>
 <br>
 Dit zijn mijn eerste ideeën van hoe mijn interface en app er uit moet komen te zien. Ik heb de mobile navigatie en de desktop navigatie geschetst met daar onder hoe ik het zoek formulier zou willen maken. Dan als laatste nog een schetsje van hoe ik de profielen "tiles" wil maken.
 
@@ -57,8 +57,8 @@ Dit zijn mijn eerste ideeën van hoe mijn interface en app er uit moet komen te 
 
 # Progressive disclosure 
 Progressive disclosure is het voorkomen van een overvloed aan content en opties voor gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt  komen er meer opties opties te voorschijn, dat zijn dan meer checkboxes of tekst velden. Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar de extra opties overgaan of op aansluiten. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica meer in. Gebruikers kunnen ook afgeschrikt worden door een hoop invoervelden of checkboxes en formulier niet invullen. Met behulp van progressive disclosure wordt de gebruiker in kleine stapjes door een proces heen geleid met steeds kleine beetjes content/informatie die zichtbaar worden. Hier onder een paar voorbeelden. Je kunt zien dat als er een checkbox of radio button wordt aangeklikt, er meer velden tevoorschijn komen
-<img src="https://i.imgur.com/h9noEOp.png" height="700"/>
-<img src="https://i.imgur.com/9sCQg9V.png" height="700"/>
+<img src="https://i.imgur.com/h9noEOp.png" width="700"/>
+<img src="https://i.imgur.com/9sCQg9V.png" width="700"/>
 
 # Progressive enhancement 
 Progressive enchancement is het bevorderen van de gebruikservaring met behulp van css en js. Met css word er styling toegevoegd die de indeling van een webapp logischer of rustiger maakt. Met js wordt er gedrag toegevoegd wat bepaalde processen duidelijker kan maken voor gebruikers. </br>
