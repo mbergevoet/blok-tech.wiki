@@ -113,6 +113,24 @@ Omdat `var geboorteJaar` nu binnen de `function berekenLeeftijd` staat kunnen an
 6 }
 ```
 var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. `let hondenJaren` is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
+
+# Context
+Context gaat over de waarde van het `this` keyword. De waarde van `this` is de code die op dat moment wordt uitgevoerd. Daarom kan die waarde verschillen per function of per keer dat de code wordt uitgevoerd. De reden dat het context wordt genoemd is omdat het kan verschillen wanneer je het aanroept in een _object_ of een function. Als `this` word gebruikt in een function die in een object zit (of te wel een method) dan krijgt het de waarde van het hele object. Als `this` word gebruikt in een gewone function krijgt het de waarde van het _global object_, ook wel window genoemd.
+```js
+1  const boek = {
+2     titel: "programmeren",
+3     lees() {
+4        console.log(this);
+5     }
+5  };
+6  boek.lees();
+7 
+8  function leesBoek() {
+9     console.log(this)
+10 }
+11 leesboek();
+```
+De uitkomst van de `console.log` in regel 4 zal het object boek zijn. `{titel: "programmeren", lees: f}`. De uitkomst van de `console.log` in regel 9 zal het global object of window zijn. `Window{postMessage: f, blur: f, focus: f, close: f, parent: Window, ...}`
  
 # Prototypes
 Een **prototype** in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een **constructor** object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar het kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die kan worden gebruikt door alle objecten met dezelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren en kunnen ze worden gehaald uit het prototype.
@@ -179,6 +197,10 @@ In het bovenstaande voorbeeld kun je zien dat `function binnen()` de `const b` g
 * PatternFly. (n.d.). Progressive Disclosure Examples [afbeelding]. Retrieved from https://www.patternfly.org/v3/pattern-library/forms-and-controls/progressive-disclosure/index.html
 ### Scope
 * Cardillo, J. (2018, June 21). The Difference Between Function and Block Scope in JavaScript. Retrieved 25 May 2020, from https://medium.com/@josephcardillo/the-difference-between-function-and-block-scope-in-javascript-4296b2322abe
+### Context
+* Programming with Mosh. (2018, May 15). JavaScript this Keyword. Retrieved 21 June 2020, from https://www.youtube.com/watch?v=gvicrj31JOM
+* Gupta, D. (2019, January 6). Understanding Javascript ‘this’ keyword (Context). Retrieved 21 June 2020, from https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+* Mozilla Developers Network. (2020, June 2). this. Retrieved 21 June 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
 ### Protoypes
 * Object.prototype. (2019, March 23). Retrieved 25 May 2020, from https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Object/prototype
 * The Coding Train. (2017, February 22). 9.19: Prototypes in Javascript - p5.js Tutorial [Video file]. In YouTube. Retrieved 25 May 2020, from https://www.youtube.com/watch?v=hS_WqkyUah8&t=618s
