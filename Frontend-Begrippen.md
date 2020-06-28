@@ -64,6 +64,14 @@ Progressive disclosure is het voorkomen van een overvloed aan content en opties 
 Progressive enchancement is het bevorderen van de gebruikservaring met behulp van css en js. Met css word er styling toegevoegd die de indeling van een webapp logischer of rustiger maakt. Met js wordt er gedrag toegevoegd wat bepaalde processen duidelijker kan maken voor gebruikers. </br>
 De app moet ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML. Dus alles wat wordt toegevoegd word aan de app dat geen HTML is, is progressive enhancement.
 
+<img src="https://i.imgur.com/IRi7Qnc.png" height="500"/>
+<img src="https://i.imgur.com/KRzwYnW.png" height="500"/>
+<br>
+In het voorbeeld hier boven is het zien hoe CSS de gebruikerservaring kan bevorderen. In de linker afbeelding is de ruwe HTML te zien. De tekst is niet overzichtelijk en het is niet duidelijk waar het tekst blok begint en eindigt. Op de afbeelding rechts is CSS toegepast. Het tekst blok krijgt afgeronde hoeken en een _dropshadow _zodat hij opvalt opzichte van de achtergrond. De afbeelding word uitgelijnd in het midden en kleiner gemaakt. De kopjes worden dik gedrukt voor extra nadruk en de tekst krijgt een ander lettertype voor betere leesbaarheid. En tenslotte zit er ook nog een klein stukje JS achter.
+<img src="https://i.imgur.com/I8W4oK5.png" height="300"/>
+<br>
+Als er een afbeelding wordt geselecteerd in het `input[type=file]` word deze voorvertoond om te kunnen "uploaden".
+
 # Toepassing
 Ik gebruik progressive disclosure in mijn zoek functie en in mijn filter functie op de resultaten pagina.
 Ik gebruik progressive enchancement op punten waar transities of partial states nodig zijn.
