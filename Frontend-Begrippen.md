@@ -56,13 +56,13 @@ Dit zijn mijn eerste ideeën van hoe mijn interface en app er uit moet komen te 
 * Een pagina waarin je progressive enhancement binnen je feature uitlegt
 
 # Progressive disclosure 
-Progressive disclosure is het voorkomen van een overvloed aan content en opties voor gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt  komen er meer opties opties te voorschijn, dat zijn dan meer checkboxes of tekst velden. Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar de extra opties overgaan of op aansluiten. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt ziet hij door de bomen het bos niet meer en zit er geen logica meer in. Gebruikers kunnen ook afgeschrikt worden door een hoop invoervelden of checkboxes en formulier niet invullen. Met behulp van progressive disclosure wordt de gebruiker in kleine stapjes door een proces heen geleid met steeds kleine beetjes content/informatie die zichtbaar worden. Hier onder een paar voorbeelden. Je kunt zien dat als er een checkbox of radio button wordt aangeklikt, er meer velden tevoorschijn komen
+**Progressive disclosure** is het voorkomen van een overvloed aan content en opties voor gebruikers. Het wordt vooral gebruikt bij formulieren op een website. Wanneer een gebruiker een tekst veld invult of een checkbox aanklikt komen er meer opties te voorschijn, dat zijn dan meer checkboxes of tekst velden. Door dat te doen heeft de gebruiker niet het idee dat hij overspoeld wordt met opties en snapt hij ook waar de extra opties overgaan of op aansluiten. Want als een gebruiker zo maar een hele waslijst aan opties voorgeschoteld krijgt, ziet hij door de bomen het bos niet meer en zit er geen logica meer in. Gebruikers kunnen ook afgeschrikt worden door een hoop invoervelden of checkboxes en formulier niet invullen. Met behulp van progressive disclosure wordt de gebruiker in kleine stapjes door een proces heen geleid met steeds kleine beetjes content/informatie die zichtbaar worden. Hier onder een paar voorbeelden. Je kunt zien dat als er een checkbox of radio button wordt aangeklikt, er meer velden tevoorschijn komen.
 <img src="https://i.imgur.com/h9noEOp.png" width="700"/>
 <img src="https://i.imgur.com/9sCQg9V.png" width="700"/>
 
 # Progressive enhancement 
-Progressive enchancement is het bevorderen van de gebruikservaring met behulp van css en js. Met css word er styling toegevoegd die de indeling van een webapp logischer of rustiger maakt. Met js wordt er gedrag toegevoegd wat bepaalde processen duidelijker kan maken voor gebruikers. </br>
-De app moet ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor css en js zijn. Alle functies moeten toegankelijk zijn met alleen HTML. Dus alles wat wordt toegevoegd word aan de app dat geen HTML is, is progressive enhancement.
+**Progressive enchancement** is het bevorderen van de gebruikservaring met behulp van CSS en JS. Met CSS word er styling toegevoegd die de indeling van een webapp logischer of rustiger maakt. Met JS wordt er gedrag toegevoegd wat bepaalde processen duidelijker kan maken voor gebruikers. </br>
+De app moet ook nog kunnen werken op een kindle e-reader bij wijze van spreken waar geen opties voor CSS en JS zijn. Alle functies moeten toegankelijk zijn met alleen HTML. Dus alles wat wordt toegevoegd word aan de app dat geen HTML is, is progressive enhancement.
 
 <img src="https://i.imgur.com/IRi7Qnc.png" height="500"/>
 <img src="https://i.imgur.com/KRzwYnW.png" height="500"/>
@@ -85,7 +85,7 @@ De `.reduce()` function kun je gebruiken als je alleen geïnteresseerd bent in �
 met de `.filter()` function kun je gebruiken als je waarden wilt vergelijken met een bepaalde voorwaarden. In de `.filter()` function schrijf je een statement die word vergeleken met alle waardes. Als het statement `true` is wordt er een array gemaakt van die waarden.
 
 # Scope
-Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen **Globale variabelen** en **Locale variabelen**. Globale variabelen worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
+**Scope** in webdevelopment betekend de toegang die een variabele heeft tot bepaalde delen van de code. Belangrijk daarvoor is het verschil tussen **Globale variabelen** en **Locale variabelen**. Globale variabelen worden ook wel _global-scoped variables_ genoemd. Hier onder een voorbeeld van global scope.
 ```js
 1 //global scoped variabele
 2 var geboorteJaar = 1998;
@@ -96,7 +96,7 @@ Scope in webdevelopment betekend de toegang die een variabele heeft tot bepaalde
 ```
 Omdat de variabele  `geboorteJaar` een var is en niet binnen een andere function staat kan de `function berekenLeeftijd` de variabele `geboorteJaar` gebruiken. Andere functions kunnen de variabelen `geboorteJaar` ook gebruiken omdat hij niet tussen 'curly brackets' staat. 
 </br>
-Binnen Local variabelen zijn er weer twee soorten scope, **Function scope** en **Block scope**. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in js is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
+Binnen Local variabelen zijn er weer twee soorten scope, **Function scope** en **Block scope**. Function scope wil zeggen dat de variabelen binnen een function alleen toegang hebben tot alles wat er in de overkoepelende function staat. Een var in JS is function scoped. Block scope betekent dat een variabele alleen toegang heeft tot wat er tussen 'curly brackets' staat. Hier een voorbeeld van function scope.
 ```js
 1 function berekenLeeftijd(){
 2    var geboorteJaar = 1998;
@@ -112,10 +112,10 @@ Omdat `var geboorteJaar` nu binnen de `function berekenLeeftijd` staat kunnen an
 5      }
 6 }
 ```
-var 'leeftijd' is nog steeds _function-scoped_ omdat het if statement het nog kan gebruiken. `let hondenJaren` is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
+var 'leeftijd' is nog steeds _function-scoped_ omdat het _if-statement_ het nog kan gebruiken. `let hondenJaren` is hier _block-scoped_, hij staat tussen de 'curly brackets' van het if statement (de block) en omdat het een let variabele is kan deze niet buiten de block gebruikt worden. 
 
 # Context
-Context gaat over de waarde van het `this` keyword. De waarde van `this` is de code die op dat moment wordt uitgevoerd. Daarom kan die waarde verschillen per function of per keer dat de code wordt uitgevoerd. De reden dat het context wordt genoemd is omdat het kan verschillen wanneer je het aanroept in een _object_ of een function. Als `this` word gebruikt in een function die in een object zit (of te wel een method) dan krijgt het de waarde van het hele object. Als `this` word gebruikt in een gewone function krijgt het de waarde van het _global object_, ook wel window genoemd.
+**Context** gaat over de waarde van het `this` _keyword_. De waarde van `this` is de code die op dat moment wordt uitgevoerd. Daarom kan die waarde verschillen per function of per keer dat de code wordt uitgevoerd. De reden dat het context wordt genoemd is omdat het kan verschillen wanneer je het aanroept in een _object_ of een function. Als `this` word gebruikt in een function die in een object zit (of te wel een _method_) dan krijgt het de waarde van het hele object. Als `this` word gebruikt in een gewone function krijgt het de waarde van het _global object_, ook wel window genoemd.
 ```js
 1  const boek = {
 2     titel: "programmeren",
@@ -133,7 +133,7 @@ Context gaat over de waarde van het `this` keyword. De waarde van `this` is de c
 De uitkomst van de `console.log` in regel 4 zal het object boek zijn. `{titel: "programmeren", lees: f}`. De uitkomst van de `console.log` in regel 9 zal het global object of window zijn. `Window{postMessage: f, blur: f, focus: f, close: f, parent: Window, ...}`
  
 # Prototypes
-Een **prototype** in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een **constructor** object gebruikt en meerdere objecten declareerd zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar het kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die kan worden gebruikt door alle objecten met dezelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren en kunnen ze worden gehaald uit het prototype.
+Een **prototype** in JavaScript is een manier om dingen te veranderen of te gebruiken voor meerdere objecten te gelijk. Normaal wanneer je een **constructor** object gebruikt en meerdere objecten declareert, zullen er altijd functies en waardes uit de functie dubbel gebruikt worden. Dat kan wel maar het kan veel korter en efficiënter wanneer je een prototype gebruikt. Door een prototype te maken kun je daar in een functie of variabelen aanmaken die kan worden gebruikt door alle objecten met dezelfde constructor. Zo hoeft Javascript niet steeds de overeenkomende functies of variabelen dubbel te creëren en kunnen ze worden gehaald uit het prototype.
 
 Voorbeeld van MDN
 ```js
@@ -163,7 +163,7 @@ Employee.prototype.greet = function() {
 };
 ```
 # Hoisting
-Functions en variabelen kunnen **gehoist** (omhoog gehesen) worden naar de bovenkant van de scope waarin de function of variabele zich in bevind. Dit wordt veroorzaakt door de manier waarop Javascript code interpreteert. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
+Functions en variabelen kunnen **gehoist** (omhoog gehesen) worden naar de bovenkant van de scope waarin de function of variabele zich in bevind. Dit wordt veroorzaakt door de manier waarop JavaScript code interpreteert. Dit gebeurt meestal als een variabele of een function eerder wordt aangeroepen dat hij gedeclareerd word. Of anders geformuleerd, een functie of variabelen kan gedeclareerd worden nadat deze al is gebruikt/aangeroepen.
 ```js
 1 groet();
 2
@@ -210,17 +210,3 @@ In het bovenstaande voorbeeld kun je zien dat `function binnen()` de `const b` g
 ### Closures
 * Closures. (2020, May 31). Retrieved 2 June 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 * Ram, P. (2019, August 29). A simple guide to help you understand closures in JavaScript. Retrieved 2 May 2020, from https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
-
-
-***
-
-### Verbeter punten voor Herkansing
-* Documenteer alles in een wiki page van front end
-* Beschrijf alles concepten
-* Hoisting duidelijkere taal en duidelijker met het voorbeeld
-* Scope uitleg mist
-* APA STIJL VOOR DE BRONNEN!
-* Voorbeeld van progessive enhancement
-* Spellingsfouten eruit halen
-<br>
-Herkansing einde blok vier
